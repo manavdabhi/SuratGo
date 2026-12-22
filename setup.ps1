@@ -91,7 +91,9 @@ function Invoke-Psql($database, [string[]]$arguments) {
     finally { Remove-Item Env:PGPASSWORD -ErrorAction SilentlyContinue }
 }
 function Get-Value($database, $sql) {
-    $r = Invoke-Psql $database @('-A', '-t', '-c', $sql)
+    # Windows PowerShell drops double quotes from program arguments unless they are escaped; without them
+    # PostgreSQL would turn "SuratGo" into suratgo
+    $r = Invoke-Psql $database @('-A', '-t', '-c', $sql.Replace('"', '\"'))
     if ($LASTEXITCODE -ne 0) { throw "Database error: $($r -join ' ')" }
     return ($r -join "`n").Trim()
 }
