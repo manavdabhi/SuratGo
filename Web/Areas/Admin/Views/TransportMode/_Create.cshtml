@@ -1,0 +1,47 @@
+<div class="modal fade" id="transportModeModal" tabindex="-1" aria-labelledby="transportModeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="transportModeForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="transportModeModalLabel">Add Transport Mode</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row gy-3">
+                        <div class="col-lg-12">
+                            <label for="transportModeName">Name</label>
+                            <input type="text" class="form-control" name="transportModeName" id="transportModeName"
+                                   placeholder="e.g. City Bus" maxlength="50" />
+                        </div>
+
+                        <div class="col-lg-12">
+                            <label for="transportModeNameGu">Gujarati Name <span class="text-secondary">(optional)</span></label>
+                            <input type="text" class="form-control" name="transportModeNameGu" id="transportModeNameGu"
+                                   placeholder="e.g. સિટી બસ" maxlength="50" lang="gu" />
+                        </div>
+
+                        <div class="col-lg-12">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="transportModeStatus" checked>
+                                <label class="form-check-label" for="transportModeStatus">Active</label>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12">
+                            <button type="submit" id="btnSaveTransportMode" class="btn btn-primary">
+                                <i class="fi fi-rr-disk me-2"></i>Save
+                            </button>
+                            <button type="button" id="btnSaveAddNewTransportMode" class="btn btn-secondary">
+                                <i class="fi fi-rr-disk me-2"></i>Save &amp; Add New
+                            </button>
+                            <button type="button" class="btn btn-light" data-bs-dismiss="modal">
+                                <i class="fi fi-rr-cross-circle me-2"></i>Cancel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

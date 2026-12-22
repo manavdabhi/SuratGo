@@ -1,0 +1,76 @@
+<div class="modal fade" id="stopModal" tabindex="-1" aria-labelledby="stopModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="stopForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="stopModalLabel">Add Stop</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row gy-3">
+                        <div class="col-md-6">
+                            <label for="stopName">Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="stopName" name="stopName" maxlength="150" placeholder="e.g. Udhna Darwaja" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="stopNameGu">Gujarati Name</label>
+                            <input type="text" class="form-control" id="stopNameGu" name="stopNameGu" maxlength="150" lang="gu" placeholder="e.g. ઉધના દરવાજા" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="stopCode">Stop Code</label>
+                            <input type="text" class="form-control" id="stopCode" name="stopCode" maxlength="20" />
+                        </div>
+                        <div class="col-md-8">
+                            <label for="stopArea">Area</label>
+                            <select class="form-select select2" id="stopArea" name="stopArea"></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="stopLatitude">Latitude</label>
+                            <input type="number" class="form-control" id="stopLatitude" name="stopLatitude" step="any" placeholder="21.1855" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="stopLongitude">Longitude</label>
+                            <input type="number" class="form-control" id="stopLongitude" name="stopLongitude" step="any" placeholder="72.8335" />
+                        </div>
+                        <div class="col-md-4 d-flex align-items-end">
+                            <a href="#" target="_blank" rel="noopener" id="stopMapLink" class="btn btn-light w-100 disabled" aria-disabled="true">
+                                <i class="fi fi-rr-map-marker me-1"></i>Check on map
+                            </a>
+                        </div>
+                        <div class="col-md-12">
+                            <span class="d-block mb-1">Modes that stop here</span>
+                            <div id="stopModes" class="d-flex flex-wrap gap-3"></div>
+                            <small class="text-secondary">Adding the stop to a route also ticks that route's mode automatically.</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="stopDataSource">Data Source</label>
+                            <select class="form-select select2" id="stopDataSource" name="stopDataSource"></select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="stopOsmId">OpenStreetMap ID</label>
+                            <input type="number" class="form-control" id="stopOsmId" name="stopOsmId" min="1" step="1" />
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="stopStatus" checked>
+                                <label class="form-check-label" for="stopStatus">Active (shown on the website)</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="stopVerified">
+                                <label class="form-check-label" for="stopVerified">I checked this stop today</label>
+                            </div>
+                            <small class="text-secondary" id="stopVerifiedText"></small>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-start">
+                    <button type="submit" class="btn btn-primary"><i class="fi fi-rr-disk me-2"></i>Save</button>
+                    <button type="button" id="btnSaveAddNewStop" class="btn btn-secondary"><i class="fi fi-rr-disk me-2"></i>Save &amp; Add New</button>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal"><i class="fi fi-rr-cross-circle me-2"></i>Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

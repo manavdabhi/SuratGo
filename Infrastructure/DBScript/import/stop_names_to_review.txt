@@ -1,0 +1,64 @@
+Stop names that may be the same place (NOT merged by the importer).
+Check each pair; if they are one stop, rename one in Admin > Stops or merge them in the importer.
+
+== Bus stop and BRT station with the same name
+   KATARGAM  |  KATARGAM BRT
+   UDHNA DARWAJA  |  UDHNA DARWAJA BRT
+
+== Very similar spellings (possible typos)
+   ANUVRAT DWAR E  |  ANUVRAT DWAR W
+   HARI DARSHAN SOCIETY GODADARA  |  SAI DARSHAN SOCIETY GODADARA
+   KATARGAM POLCE STATION  |  KATARGAM POLICE STATION
+   MAJURA GATE1  |  MAJURA GATE3
+   MAJURA GATE1  |  MAJURA GATE4
+   MAJURA GATE3  |  MAJURA GATE4
+   MIRA NAGAR SOCIETY  |  RAMNAGAR SOCIETY
+   MODEL TOWN DUMBHAL 1  |  MODEL TOWN DUMBHAL 4
+   NAGESHWAR TEMPLE  |  VAGESHWARI TEMPLE
+   NAVSARI BAZAAR  |  NAVSARI BAZAR
+   NEW CIVIL HOSPITAL1  |  NEW CIVIL HOSPITAL2
+   PALANPUR GAAM TALAV  |  PALANPUR GAM TALAV
+   PANAS GAM JUNCTION  |  PUNA GAM JUNCTION
+   PASODARA GAAM  |  PASODARA GAM
+   PRANAM RESIDENCY  |  PRANAM RESIDENCY 1
+   SACHIN RD NO 2 APPROACH  |  SACHIN RD NO 82 APPROACH
+   SAGAR INDUSTRIAL ESTATE  |  SANSKAR INDUSTRIAL ESTATE
+   SHAARDA VIDHYA MANDIR  |  SHARDA VIDHYA MANDIR
+   UDHNA DARWAJA  |  UDHNA DARWAZA
+   VADOD GAAMU  |  VADOD GAM.U
+   VADOD GAM.U  |  VADOD GAMUP
+
+== Other notes from the import
+   stop 'ADAJAN GSRTC' merged into 'ADAJAN G.S.R.T.C.'
+   stop 'DIET' merged into 'D.I.E.T.'
+   stop 'GANESH NAGAR' merged into 'GANESHNAGAR'
+   stop 'KATAR GAM' merged into 'KATARGAM'
+   stop 'KATAR GAM DARWAJA' merged into 'KATARGAM DARWAJA'
+   stop 'KHATODARA GIDC' merged into 'KHATODARA G.I.D.C.'
+   stop 'LP SAVANI' merged into 'L.P. SAVANI'
+   stop 'MORABHAGAL' merged into 'MORA BHAGAL'
+   stop 'PANDESARA GIDC' merged into 'PANDESARA G.I.D.C.'
+   stop 'RAM NAGAR' merged into 'RAMNAGAR'
+   stop 'S.D JAIN SCHOOL' merged into 'S.D. JAIN SCHOOL'
+   stop 'SHYAMDHAMMANDIR' merged into 'SHYAMDHAM MANDIR'
+   stop 'SITA NAGAR' merged into 'SITANAGAR'
+   23 UP: time at 'PALIWAL' goes backwards, left empty
+   23 UP: time at 'SACHIN GIDC NAKA' goes backwards, left empty
+   102DR UP: 'DABHOLI CHAR RASTA' twice in a row, kept once
+   102DR DOWN: 'DABHOLI CHAR RASTA' twice in a row, kept once
+   205H UP: 'SACHIN GIDC JUNCTION' twice in a row, kept once
+   205H DOWN: 'SACHIN GIDC JUNCTION' twice in a row, kept once
+   216K UP: time at 'JAWAHARLAL NEHRU GARDEN' goes backwards, left empty
+   217M UP: 'MORA BHAGAL' twice in a row, kept once
+   217M DOWN: 'MORA BHAGAL' twice in a row, kept once
+   226J UP: 'KATARGAM DARWAJA' twice in a row, kept once
+   226J DOWN: 'KATARGAM DARWAJA' twice in a row, kept once
+   403 UP: 'SITANAGAR' twice in a row, kept once
+   403 DOWN: 'SITANAGAR' twice in a row, kept once
+   413 UP: 'KUMBHARIYA GAAM' twice in a row, kept once
+   413 DOWN: 'KUMBHARIYA GAAM' twice in a row, kept once
+   BAPS-2 UP: 'GANDHI KUTIR' twice in a row, kept once
+   BAPS-2 UP: 'MAAN DARWAJA' twice in a row, kept once
+   BAPS-3 DOWN: 'DR S.P MUKHER BRID' twice in a row, kept once
+   BAPS-4 DOWN: 'MAHARANA PRATAP GARDEN' twice in a row, kept once
+   SDB-3 UP: 'SANJEEVKUMAR AUDITORIUM' twice in a row, kept once

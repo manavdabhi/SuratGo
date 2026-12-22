@@ -1,0 +1,47 @@
+@{
+    ViewData["Title"] = "Transport Mode";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+            <div>
+                <h4 class="mb-1">Transport Mode</h4>
+                <p class="m-0 text-secondary">Types of public transport, such as City Bus and BRTS</p>
+            </div>
+            <div class="page-title-right d-flex align-items-center gap-2">
+                <button type="button" class="btn btn-primary" onclick="TransportModeCreateModule.openTransportModeModal()">
+                    <i class="fi fi-rr-plus-small me-2"></i>Add Transport Mode
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="card">
+            <div class="card-body">
+                <table id="tblTransportMode" class="table table-hover align-middle w-100">
+                    <thead>
+                        <tr class="bg-light">
+                            <th class="text-center">Action</th>
+                            <th>Sr. No.</th>
+                            <th>Name</th>
+                            <th>Gujarati Name</th>
+                            <th class="text-center">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<partial name="_Create" />
+
+@section Scripts {
+    <script src="~/js/transport-mode/transport-mode.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/transport-mode/transport-mode-create.js?@ViewData["jsVersion"]"></script>
+}

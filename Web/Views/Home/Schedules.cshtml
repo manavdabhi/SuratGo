@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "Schedules";
+}
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Schedules</h1>
+        <p>Every departure from your stop, based on the published timetable.</p>
+    </div>
+</section>
+
+<div class="container">
+    <form class="filter-card" id="scheduleForm" novalidate>
+        <div class="field">
+            <label for="scheduleRoute">Route</label>
+            <select id="scheduleRoute" required><option value="">Loading routes...</option></select>
+        </div>
+        <div class="field">
+            <label for="scheduleDirection">Direction</label>
+            <select id="scheduleDirection" disabled></select>
+        </div>
+        <div class="field">
+            <label for="scheduleStop">From stop</label>
+            <select id="scheduleStop" disabled></select>
+        </div>
+        <div class="field">
+            <label for="scheduleDay">Day</label>
+            <select id="scheduleDay"></select>
+        </div>
+    </form>
+
+    <section class="panel panel--flush schedule-panel" aria-live="polite">
+        <div class="panel-head">
+            <h2 id="scheduleTitle">Departure times</h2>
+            <span class="muted" id="scheduleNote"></span>
+        </div>
+        <div id="scheduleTimes"></div>
+    </section>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/schedules.js?@ViewData["jsVersion"]"></script>
+}

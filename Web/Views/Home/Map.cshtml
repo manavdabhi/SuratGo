@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Transit map";
+    ViewData["BodyClass"] = "page-map";
+}
+
+<div class="map-page" id="mapPage">
+    <aside class="map-panel" id="mapPanel" aria-label="Map tools">
+        <button type="button" class="map-sheet-handle" id="sheetHandle" aria-expanded="true" aria-controls="mapPanelBody">
+            <span class="sr-only">Show or hide the map panel</span>
+        </button>
+
+        <div class="map-panel-body" id="mapPanelBody">
+            <h1 class="map-title">Transit map</h1>
+            <p class="map-status muted">Tap a place name on the map, or type a stop.</p>
+
+            <form class="map-trip" id="mapTrip" autocomplete="off">
+                <div class="map-field">
+                    <span class="map-pin map-pin--from" aria-hidden="true">A</span>
+                    <label class="sr-only" for="mapFrom">From</label>
+                    <input type="text" id="mapFrom" placeholder="From" />
+                </div>
+                <button type="button" class="map-swap" id="mapSwap" aria-label="Swap From and To">&#8645;</button>
+                <div class="map-field">
+                    <span class="map-pin map-pin--to" aria-hidden="true">B</span>
+                    <label class="sr-only" for="mapTo">To</label>
+                    <input type="text" id="mapTo" placeholder="To" />
+                </div>
+                <div class="map-trip-actions">
+                    <button type="button" class="btn-link" id="mapClear">Clear</button>
+                    <a class="btn-link" id="mapFullDetails" href="#" hidden>Full details &rarr;</a>
+                </div>
+            </form>
+
+            <div id="mapResults" class="map-results" aria-live="polite"></div>
+
+            <section class="map-section map-legend" aria-label="Legend">
+                <h2>Legend</h2>
+                <p class="muted small">Untick a line to hide it.</p>
+                <ul id="mapLayers">
+                    <li><label><input type="checkbox" checked data-layer="hmc" /><span class="line line--hmc"></span>HMC</label></li>
+                    <li><label><input type="checkbox" checked data-layer="brts" /><span class="line line--brts"></span>BRTS network</label></li>
+                    <li><label><input type="checkbox" checked data-layer="cbs" /><span class="line line--cbs"></span>City Bus (CBS) network</label></li>
+                    <li><label><input type="checkbox" checked data-layer="roads" /><span class="line line--road"></span>Road network</label></li>
+                    <li><label><input type="checkbox" checked data-layer="rail" /><span class="line line--rail"></span>Railway</label></li>
+                    <li><label><input type="checkbox" checked data-layer="water" /><span class="box box--water"></span>Water body</label></li>
+                    <li><label><input type="checkbox" checked data-layer="built" /><span class="box box--built"></span>Built up</label></li>
+                    <li><label><input type="checkbox" checked data-layer="smc" /><span class="line line--smc"></span>SMC boundary</label></li>
+                    <li><label><input type="checkbox" checked data-layer="suda" /><span class="line line--suda"></span>SUDA boundary</label></li>
+                </ul>
+                <p class="muted small">Redrawn from Sitilink's Surat PT Network map. Source: SMC &amp; SUDA.</p>
+            </section>
+        </div>
+    </aside>
+
+    <div class="tmap" id="map" tabindex="0" role="application"
+         aria-label="Surat transit map. Drag to move, scroll or pinch to zoom, arrow keys and plus or minus also work."
+         data-src="@Url.Content("~/assets/images/transit-map/surat-transit-map.svg")?@ViewData["jsVersion"]">
+        <p class="tmap-loading" id="mapLoading">Loading map...</p>
+        <div class="tmap-ctl">
+            <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+            <button type="button" id="zoomOut" aria-label="Zoom out">&minus;</button>
+            <button type="button" id="zoomFit" aria-label="Show the whole map" title="Whole map">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/stop-picker.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/pages/map.js?@ViewData["jsVersion"]"></script>
+}

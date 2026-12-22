@@ -1,0 +1,35 @@
+@* From / To / date search box. Script: js/journey-form.js *@
+<form class="search-card" id="searchForm" autocomplete="off" novalidate>
+    <div class="search-field">
+        <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" /></svg>
+        <div>
+            <label for="fromStop">From</label>
+            <input type="text" id="fromStop" name="from" placeholder="e.g. Udhna Darwaja" maxlength="100" />
+        </div>
+    </div>
+
+    <button type="button" class="btn-swap" id="btnSwap" aria-label="Swap From and To">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15m0 0-4-4m4 4-4 4M20 16H5m0 0 4-4m-4 4 4 4" /></svg>
+    </button>
+
+    <div class="search-field">
+        <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" /></svg>
+        <div>
+            <label for="toStop">To</label>
+            <input type="text" id="toStop" name="to" placeholder="e.g. Pal RTO" maxlength="100" />
+        </div>
+    </div>
+
+    <div class="search-date">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 7h14v11H5V9Zm2 3v2h2v-2H7Zm4 0v2h2v-2h-2Zm4 0v2h2v-2h-2Z" /></svg>
+        <label for="travelDate" class="visually-hidden">Travel date</label>
+        <select id="travelDate" name="date"></select>
+    </div>
+
+    <button type="submit" class="btn-navy">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z" /></svg>
+        Find Routes
+    </button>
+
+    <p class="search-error" id="searchError" role="alert" hidden></p>
+</form>

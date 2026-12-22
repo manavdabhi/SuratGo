@@ -1,0 +1,15 @@
+@inject IConfiguration Configuration
+<script>
+    // Where the API lives. Development: https://localhost:7101/  Server: /api/
+    var ConfigApiUrl = '@Configuration["ApiUrl"]';
+</script>
+<script src="~/assets/plugins/jquery/jquery.min.js"></script>
+<script src="~/assets/plugins/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="~/assets/plugins/validate/jquery.validate.min.js"></script>
+<script src="~/assets/plugins/toastr/toastr.min.js"></script>
+<script src="~/assets/plugins/sweetalert/sweetalert.min.js"></script>
+<script src="~/assets/plugins/moment/moment.min.js"></script>
+
+<script src="~/js/utility.js?@ViewData["jsVersion"]"></script>
+<script src="~/js/auth.js?@ViewData["jsVersion"]"></script>
+<script src="~/js/lov.js?@ViewData["jsVersion"]"></script>

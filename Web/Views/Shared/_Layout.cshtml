@@ -1,0 +1,117 @@
+@inject IConfiguration Configuration
+@{
+    string currentAction = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
+    string currentController = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+    bool isHome = currentController == "Home" && currentAction == "Index";
+
+    // Highlight a menu item when the current page is one of its actions
+    string NavClass(params string[] actions) =>
+        currentController == "Home" && actions.Contains(currentAction) ? "nav-link is-active" : "nav-link";
+    string? NavCurrent(params string[] actions) =>
+        currentController == "Home" && actions.Contains(currentAction) ? "page" : null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SuratGo - Surat City Bus and BRTS routes, schedules and fares." />
+    <title>@ViewData["Title"] - SuratGo</title>
+
+    <link rel="icon" type="image/png" href="~/assets/images/brand/favicon-64.png" />
+    <link rel="apple-touch-icon" href="~/assets/images/brand/apple-touch-icon.png" />
+    <link href="~/assets/fonts/inter/fonts.css" rel="stylesheet" />
+    <link href="~/css/public.css?@ViewData["jsVersion"]" rel="stylesheet" />
+    @await RenderSectionAsync("Styles", required: false)
+
+    <script>
+        // Where the API lives. Development: https://localhost:7101/  Server: /api/
+        var ConfigApiUrl = '@Configuration["ApiUrl"]';
+    </script>
+</head>
+<body class="@(isHome ? "page-home" : "page-inner") @ViewData["BodyClass"]">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header @(isHome ? "site-header--overlay" : "")">
+        <div class="header-inner">
+            <a class="brand" href="~/" aria-label="SuratGo home">
+                <img src="~/assets/images/brand/suratgo-logo-red-header.png" alt="SuratGo" class="brand-logo" width="278" height="52" />
+            </a>
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-tagline">Fast &bull; Reliable &bull; Accessible</span>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main">
+                <a class="@NavClass("Index", "Journey")" aria-current="@NavCurrent("Index", "Journey")" href="~/">Home</a>
+                <a class="@NavClass("Routes", "RouteDetail", "StopDetail")" aria-current="@NavCurrent("Routes", "RouteDetail", "StopDetail")" href="~/routes">Routes</a>
+                <a class="@NavClass("Map")" aria-current="@NavCurrent("Map")" href="~/map">Map</a>
+                <a class="@NavClass("Schedules")" aria-current="@NavCurrent("Schedules")" href="~/schedules">Schedules</a>
+                <a class="@NavClass("Fares")" aria-current="@NavCurrent("Fares")" href="~/fares">Fare Info</a>
+                <a class="@NavClass("Help", "Notices")" aria-current="@NavCurrent("Help", "Notices")" href="~/help">Help</a>
+            </nav>
+
+            <div class="header-account">
+                <!-- Nobody logged in -->
+                <a class="btn-login" id="navGuest" href="~/account/login">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.42 0-8 2.24-8 5v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1c0-2.76-3.58-5-8-5Z" /></svg>
+                    <span>Login</span>
+                </a>
+
+                <!-- Logged in (public.js) -->
+                <div class="user-menu" id="navUser" hidden>
+                    <button type="button" class="btn-login" id="userMenuBtn" aria-haspopup="true" aria-expanded="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.42 0-8 2.24-8 5v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1c0-2.76-3.58-5-8-5Z" /></svg>
+                        <span id="navUserName">Account</span>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown" hidden>
+                        <a href="~/admin/dashboard" id="navAdminLink" hidden>Admin panel</a>
+                        <button type="button" id="btnLogout">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a href="~/" class="footer-brand" aria-label="SuratGo home">
+                <img src="~/assets/images/brand/suratgo-logo-red-light-footer.png" alt="SuratGo" width="214" height="40" />
+            </a>
+            <span class="footer-divider" aria-hidden="true"></span>
+            <span class="footer-org">Surat City Bus &amp; BRTS Guide</span>
+
+            <div class="footer-social">
+                <a href="#" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z" /></svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM16.5 1h-9A6.5 6.5 0 0 0 1 7.5v9A6.5 6.5 0 0 0 7.5 23h9a6.5 6.5 0 0 0 6.5-6.5v-9A6.5 6.5 0 0 0 16.5 1Zm4.7 15.5a4.7 4.7 0 0 1-4.7 4.7h-9a4.7 4.7 0 0 1-4.7-4.7v-9a4.7 4.7 0 0 1 4.7-4.7h9a4.7 4.7 0 0 1 4.7 4.7v9Z" /></svg>
+                </a>
+                <a href="#" aria-label="X">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 2h3.3l-7.2 8.3L22.4 22h-6.6l-5.2-6.8L4.6 22H1.3l7.7-8.8L.9 2h6.8l4.7 6.2L17.8 2Zm-1.2 18h1.8L6.6 3.9H4.7L16.6 20Z" /></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6c0-.9.6-1.1 1-1.1h2.6V1h-3.6C10 1 9.2 3.9 9.2 5.8V8H6.8v4h2.4v11H14V12h3.2l.4-4H14Z" /></svg>
+                </a>
+            </div>
+
+            <span class="footer-divider" aria-hidden="true"></span>
+            <span class="footer-motto">Move Better. Live Better.</span>
+        </div>
+        <p class="footer-note">&copy; @DateTime.Now.Year SuratGo &middot; Bus timings come from the published timetable, not live GPS.</p>
+    </footer>
+
+    <div class="toast-area" id="toastArea" aria-live="polite"></div>
+
+    <script src="~/js/sg-core.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/public.js?@ViewData["jsVersion"]"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

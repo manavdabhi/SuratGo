@@ -1,0 +1,24 @@
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace Core.Domain
+{
+    [Table("day_type")]
+    public class DayType
+    {
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        [Column("id")]
+        public short Id { get; set; }
+
+        [Column("name")]
+        public string Name { get; set; } = string.Empty;
+
+        [Column("is_active")]
+        public bool Is_active { get; set; }
+
+        [Column("modified_by")]
+        public string? Modified_by { get; set; }
+
+        [Column("modified_date")]
+        public DateTime? Modified_date { get; set; }
+    }
+}

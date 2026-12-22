@@ -1,0 +1,86 @@
+@{
+    ViewData["Title"] = "Surat City Bus & BRTS";
+}
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-photo" role="img" aria-label="A red electric city bus at a bus station in Surat"></div>
+    <div class="hero-swoosh" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+        <h1 class="hero-title"><img src="~/assets/images/brand/suratgo-logo-red.png" alt="SuratGo" width="660" height="124" /></h1>
+        <p class="hero-subtitle">Your City. Our Priority.</p>
+        <p class="hero-text">Travel smart, travel easy with SuratGo.</p>
+
+        <button type="button" class="btn-red" id="btnPlanJourney">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a3 3 0 0 1 3 3v12a2 2 0 0 1-1 1.7V20a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1.3A2 2 0 0 1 3 17V5a3 3 0 0 1 3-3Zm0 3v6h12V5H6Zm1.5 8.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm9 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z" /></svg>
+            Plan Your Journey
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </button>
+    </div>
+</section>
+
+<!-- ===== Journey search ===== -->
+<div class="container">
+    <partial name="_JourneySearch" />
+
+    <!-- ===== Quick links ===== -->
+    <section class="quick-links" aria-label="Quick links">
+        <a class="quick-card" href="~/routes">
+            <span class="quick-icon quick-icon--navy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a3 3 0 0 1 3 3v12a2 2 0 0 1-1 1.7V21a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-2H8v2a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-2.3A2 2 0 0 1 4 17V5a3 3 0 0 1 3-3Zm0 2.5a1 1 0 0 0-1 1V11h12V5.5a1 1 0 0 0-1-1H7Zm1 9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM9 1h6v1H9z" /></svg>
+            </span>
+            <span class="quick-label">View All<br />Routes</span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </a>
+        <a class="quick-card" href="~/schedules">
+            <span class="quick-icon quick-icon--red">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+            </span>
+            <span class="quick-label">Check<br />Schedules</span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </a>
+        <a class="quick-card" href="~/fares">
+            <span class="quick-icon quick-icon--wallet">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="w-back" d="M4 7.5 16.5 3.2a1.5 1.5 0 0 1 1.9 1L19.5 7H4Z" /><rect class="w-body" x="2.5" y="7" width="19" height="13.5" rx="2.5" /><path class="w-flap" d="M15 11.5h6.5v5H15a2.5 2.5 0 0 1 0-5Z" /><circle class="w-dot" cx="15.5" cy="14" r="1" /></svg>
+            </span>
+            <span class="quick-label">Fare<br />Information</span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </a>
+        <a class="quick-card" href="~/help">
+            <span class="quick-icon quick-icon--navy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9 9 0 0 0-9 9v5a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1H5a7 7 0 0 1 14 0h-2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h1.9A3 3 0 0 1 16 21h-2.3a1.5 1.5 0 1 0 0 2H16a5 5 0 0 0 5-5v-7a9 9 0 0 0-9-9Z" /></svg>
+            </span>
+            <span class="quick-label">Help &amp;<br />Support</span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </a>
+    </section>
+
+    <!-- ===== Updates + green banner ===== -->
+    <section class="info-row">
+        <div class="updates-card">
+            <div class="updates-head">
+                <h2>Latest Updates</h2>
+                <a href="~/notices" class="link-blue">View All <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <ul class="updates-list" id="updatesList">
+                <!-- Filled by home.js -->
+            </ul>
+        </div>
+
+        <div class="green-card">
+            <img src="~/assets/images/brand/green-surat.jpg" alt="Line drawing of Surat landmarks and a cable-stayed bridge" class="green-art" />
+            <div class="green-text">
+                <h2>A Greener Surat <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5S9 2.5 5.2 9.3c-2.1 3.8-.6 7.6-.6 7.6L2.5 19l1.4 1.4 2.2-2.2s3.6 1.4 7.4-.6C20.3 13.8 20.5 3.5 20.5 3.5ZM7.6 16.4c2.3-3.3 5.3-6 8.9-7.9-3.1 2.4-5.6 5.1-7.6 8.4l-1.3-.5Z" /></svg><br />with SuratGo
+                </h2>
+                <p>Choose public transport. Reduce pollution.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <script src="~/js/stop-picker.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/journey-form.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/home.js?@ViewData["jsVersion"]"></script>
+}

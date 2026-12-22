@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Stops";
+}
+
+<div class="page-title-box d-sm-flex align-items-center justify-content-between">
+    <div>
+        <h4 class="mb-1">Stops</h4>
+        <p class="m-0 text-secondary">Bus and BRTS stops, with their location and which modes stop there</p>
+    </div>
+    <div class="page-title-right d-flex align-items-center gap-2">
+        <select id="stopStatusFilter" class="form-select" aria-label="Show">
+            <option value="">All stops</option>
+            <option value="true">Active only</option>
+            <option value="false">Inactive only</option>
+        </select>
+        <button type="button" class="btn btn-primary text-nowrap" onclick="StopCreateModule.openStopModal()">
+            <i class="fi fi-rr-plus-small me-2"></i>Add Stop
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <table id="tblStop" class="table table-hover align-middle w-100">
+            <thead>
+                <tr class="bg-light">
+                    <th class="text-center">Action</th>
+                    <th>Sr. No.</th>
+                    <th>Name</th>
+                    <th>Gujarati Name</th>
+                    <th>Code</th>
+                    <th>Modes</th>
+                    <th>Routes</th>
+                    <th>Data Source</th>
+                    <th class="text-center">Status</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<partial name="_Create" />
+
+@section Scripts {
+    <script src="~/js/stop/stop.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/stop/stop-create.js?@ViewData["jsVersion"]"></script>
+}

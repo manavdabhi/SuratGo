@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Fare Information";
+}
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Fare Information</h1>
+        <p>Check the ticket price between two stops, or see the full fare chart.</p>
+    </div>
+</section>
+
+<div class="container">
+    <form class="filter-card filter-card--fare" id="fareForm" novalidate autocomplete="off">
+        <div class="field">
+            <label for="fareFrom">From</label>
+            <input type="text" id="fareFrom" placeholder="e.g. Udhna Darwaja" maxlength="100" />
+        </div>
+        <div class="field">
+            <label for="fareTo">To</label>
+            <input type="text" id="fareTo" placeholder="e.g. Pal RTO" maxlength="100" />
+        </div>
+        <button type="submit" class="btn-navy">Check Fare</button>
+        <p class="search-error" id="fareError" role="alert" hidden></p>
+    </form>
+
+    <div id="fareResult" aria-live="polite"></div>
+
+    <section class="panel panel--flush">
+        <div class="panel-head">
+            <h2>Fare chart</h2>
+            <span class="muted">Fare depends on the distance you travel.</span>
+        </div>
+        <div class="fare-tables" id="fareTables"></div>
+    </section>
+</div>
+
+@section Scripts {
+    <script src="~/js/stop-picker.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/pages/fares.js?@ViewData["jsVersion"]"></script>
+}

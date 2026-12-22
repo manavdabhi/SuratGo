@@ -1,0 +1,79 @@
+@{
+    ViewData["Title"] = "Help & Support";
+}
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Help &amp; Support</h1>
+        <p>Answers to common questions, and a way to tell us when something is wrong.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="detail-layout">
+        <section class="panel panel--flush" aria-labelledby="faqHeading">
+            <div class="panel-head"><h2 id="faqHeading">Frequently asked questions</h2></div>
+            <div class="faq">
+                <details>
+                    <summary>How do I find a bus between two stops?</summary>
+                    <p>Go to <a href="/">Home</a>, type your starting stop in <strong>From</strong> and your destination in <strong>To</strong>, choose the day and press <strong>Find Routes</strong>. You can type stop names in English or Gujarati.</p>
+                </details>
+                <details>
+                    <summary>Are the bus times live?</summary>
+                    <p>No. Times come from the published timetable, not live GPS. A bus may come a few minutes early or late because of traffic.</p>
+                </details>
+                <details>
+                    <summary>Why do I see no buses between my stops?</summary>
+                    <p>SuratGo shows <strong>direct</strong> buses first. If no single route covers both stops, it shows the best ways with <strong>one or two changes</strong> of bus: where to get off, which bus to catch next, and only the stops you ride through.</p>
+                </details>
+                <details>
+                    <summary>How is the fare worked out?</summary>
+                    <p>The fare depends on the distance between your two stops. See the full chart on the <a href="/fares">Fare Info</a> page.</p>
+                </details>
+                <details>
+                    <summary>What do I need an account for?</summary>
+                    <p>Searching does not need an account. An account will let you save favourite stops and routes.</p>
+                </details>
+                <details>
+                    <summary>Where can I see diversions and holiday timings?</summary>
+                    <p>On the <a href="/notices">Latest Updates</a> page.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="side-stack">
+            <section class="panel panel--flush" aria-labelledby="feedbackHeading">
+                <div class="panel-head"><h2 id="feedbackHeading">Send feedback</h2></div>
+                <form class="feedback-form" id="feedbackForm" novalidate>
+                    <div class="form-group">
+                        <label for="feedbackType">What is it about?</label>
+                        <select class="form-control" id="feedbackType" required>
+                            <option value="">Choose one</option>
+                            <option value="WrongTiming">Wrong timing</option>
+                            <option value="WrongStop">Wrong stop</option>
+                            <option value="WrongFare">Wrong fare</option>
+                            <option value="Suggestion">Suggestion</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackRoute">Route <span class="optional">(optional)</span></label>
+                        <select class="form-control" id="feedbackRoute"><option value="">Not about one route</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackMessage">Message</label>
+                        <textarea class="form-control" id="feedbackMessage" rows="5" maxlength="1000" required
+                                  placeholder="Tell us what is wrong or what we can improve (at least 10 characters)"></textarea>
+                        <div class="form-hint"><span id="feedbackCount">0</span>/1000</div>
+                    </div>
+                    <p class="search-error" id="feedbackError" role="alert" hidden></p>
+                    <button type="submit" class="btn-red btn-block" id="btnFeedback">Send Feedback</button>
+                </form>
+            </section>
+        </aside>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/help.js?@ViewData["jsVersion"]"></script>
+}

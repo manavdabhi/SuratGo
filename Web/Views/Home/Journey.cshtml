@@ -1,0 +1,28 @@
+@{
+    ViewData["Title"] = "Journey results";
+}
+
+<section class="page-banner page-banner--search">
+    <div class="container">
+        <h1>Find your bus</h1>
+        <p>City Bus and BRTS buses between two stops, with a change of bus when there is no direct one.</p>
+    </div>
+</section>
+
+<div class="container">
+    <partial name="_JourneySearch" />
+
+    <section class="results" aria-live="polite">
+        <div class="results-head" id="journeyHead" hidden>
+            <h2 id="journeyTitle"></h2>
+            <p id="journeyMeta"></p>
+        </div>
+        <div id="journeyResults"></div>
+    </section>
+</div>
+
+@section Scripts {
+    <script src="~/js/stop-picker.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/journey-form.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/pages/journey.js?@ViewData["jsVersion"]"></script>
+}

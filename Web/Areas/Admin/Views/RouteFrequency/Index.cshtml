@@ -1,0 +1,45 @@
+@{
+    ViewData["Title"] = "Timetable";
+}
+
+<div class="page-title-box d-sm-flex align-items-center justify-content-between">
+    <div>
+        <h4 class="mb-1">Timetable</h4>
+        <p class="m-0 text-secondary">"Between these times, a bus every N minutes" for each route, day and direction</p>
+    </div>
+    <div class="page-title-right d-flex align-items-center gap-2">
+        <div style="min-width:280px">
+            <select class="form-select select2" id="rfRouteFilter" aria-label="Route"></select>
+        </div>
+        <button type="button" class="btn btn-primary text-nowrap" onclick="RouteFrequencyCreateModule.openModal()">
+            <i class="fi fi-rr-plus-small me-2"></i>Add Row
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <table id="tblRouteFrequency" class="table table-hover align-middle w-100">
+            <thead>
+                <tr class="bg-light">
+                    <th class="text-center">Action</th>
+                    <th>Route</th>
+                    <th>Day</th>
+                    <th>Direction</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Bus every</th>
+                    <th>Buses</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<partial name="_Create" />
+
+@section Scripts {
+    <script src="~/js/route-frequency/route-frequency.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/route-frequency/route-frequency-create.js?@ViewData["jsVersion"]"></script>
+}

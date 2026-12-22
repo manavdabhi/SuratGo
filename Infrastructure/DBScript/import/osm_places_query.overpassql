@@ -1,0 +1,21 @@
+[out:json][timeout:300][maxsize:536870912];
+(
+  nwr["name"]["place"](20.95,72.60,21.35,73.05);
+  nwr["name"]["amenity"](20.95,72.60,21.35,73.05);
+  nwr["name"]["leisure"](20.95,72.60,21.35,73.05);
+  nwr["name"]["tourism"](20.95,72.60,21.35,73.05);
+  nwr["name"]["historic"](20.95,72.60,21.35,73.05);
+  nwr["name"]["highway"~"bus_stop|platform|traffic_signals|crossing|turning_circle"](20.95,72.60,21.35,73.05);
+  nwr["name"]["public_transport"](20.95,72.60,21.35,73.05);
+  nwr["name"]["junction"](20.95,72.60,21.35,73.05);
+  nwr["name"]["railway"~"station|halt"](20.95,72.60,21.35,73.05);
+  nwr["name"]["aeroway"](20.95,72.60,21.35,73.05);
+  nwr["name"]["landuse"~"residential|industrial|commercial|retail"](20.95,72.60,21.35,73.05);
+  nwr["name"]["building"](20.95,72.60,21.35,73.05);
+  nwr["name"]["office"](20.95,72.60,21.35,73.05);
+  nwr["name"]["man_made"](20.95,72.60,21.35,73.05);
+  nwr["name"]["shop"~"mall|department_store|supermarket"](20.95,72.60,21.35,73.05);
+  nwr["name"]["bridge"](20.95,72.60,21.35,73.05);
+  nwr["name"]["water"](20.95,72.60,21.35,73.05);
+);
+out center tags;

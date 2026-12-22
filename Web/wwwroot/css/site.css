@@ -1,0 +1,28 @@
+/* SuratGo admin panel extras. The theme's app.min.css does the rest.
+   The public website uses public.css instead. Colours match the SuratGo logo. */
+:root {
+    --sg-primary: #0b2563;
+    --sg-primary-dark: #081a47;
+    --sg-accent: #d7202b;
+}
+
+.btn-primary { background-color: var(--sg-primary); border-color: var(--sg-primary); }
+.btn-primary:hover, .btn-primary:focus { background-color: var(--sg-primary-dark); border-color: var(--sg-primary-dark); }
+
+/* Page loader used by utility.js */
+#pageloader {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .5);
+}
+
+/* Admin > Stop Locations */
+.sl-list { overflow-y: auto; max-height: 560px; min-height: 200px; }
+.sl-list .list-group-item { font-size: 14px; }
+.sl-map { height: 560px; border-radius: 10px; z-index: 0; }
+.sl-tip { font-size: 12px; font-weight: 600; }
+@media (max-width: 991.98px) { .sl-map { height: 420px; } .sl-list { max-height: 320px; } }

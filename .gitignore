@@ -1,0 +1,17 @@
+# Build output and Visual Studio's local files (made again by building)
+bin/
+obj/
+.vs/
+*.user
+!SuratGo.slnLaunch.user
+
+# Reference project, not part of SuratGo
+Mulyankan.zip
+
+# Database dumps hold accounts and password hashes: never upload
+backup/
+*.dump
+
+# Secrets belong in User Secrets
+secrets.json
+.env

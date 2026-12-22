@@ -1,0 +1,67 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="page-title-box">
+    <h4 class="mb-1">Dashboard</h4>
+    <p class="m-0 text-secondary">Manage SuratGo's stops, routes, timings, fares and notices.</p>
+</div>
+
+<div class="row g-3 mb-3" id="dashCounts">
+    <div class="col-6 col-lg-3">
+        <a href="~/admin/stop" class="card h-100 text-decoration-none mb-0">
+            <div class="card-body">
+                <p class="text-secondary mb-1"><i class="fi fi-rr-marker me-1"></i>Stops</p>
+                <h3 class="mb-0" data-count="stops">-</h3>
+            </div>
+        </a>
+    </div>
+    <div class="col-6 col-lg-3">
+        <a href="~/admin/route" class="card h-100 text-decoration-none mb-0">
+            <div class="card-body">
+                <p class="text-secondary mb-1"><i class="fi fi-rr-route me-1"></i>Routes</p>
+                <h3 class="mb-0" data-count="routes">-</h3>
+            </div>
+        </a>
+    </div>
+    <div class="col-6 col-lg-3">
+        <a href="~/admin/routefrequency" class="card h-100 text-decoration-none mb-0">
+            <div class="card-body">
+                <p class="text-secondary mb-1"><i class="fi fi-rr-clock me-1"></i>Timetable rows</p>
+                <h3 class="mb-0" data-count="timetable_rows">-</h3>
+            </div>
+        </a>
+    </div>
+    <div class="col-6 col-lg-3">
+        <a href="~/admin/notice" class="card h-100 text-decoration-none mb-0">
+            <div class="card-body">
+                <p class="text-secondary mb-1"><i class="fi fi-rr-megaphone me-1"></i>Live notices</p>
+                <h3 class="mb-0" data-count="live_notices">-</h3>
+            </div>
+        </a>
+    </div>
+</div>
+
+<div class="card d-none" id="dashTodo">
+    <div class="card-body">
+        <h5 class="mb-2">Needs attention</h5>
+        <ul class="mb-0" id="dashTodoList"></ul>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="mb-2">Adding a new route</h5>
+        <ol class="mb-0 text-secondary">
+            <li>Add any missing stops in <a href="~/admin/stop">Stops</a> (name, Gujarati name and location).</li>
+            <li>Add the route in <a href="~/admin/route">Routes</a>, then click <strong>Save &amp; Add Stops</strong>.</li>
+            <li>Put the stops in order for both directions, with km and minutes from the first stop.</li>
+            <li>Add the <a href="~/admin/routefrequency">Timetable</a>: from / to times and minutes between buses for each day type.</li>
+            <li>Check the <a href="~/admin/farerule">Fares</a> slabs cover the route's length.</li>
+        </ol>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/dashboard/dashboard.js?@ViewData["jsVersion"]"></script>
+}

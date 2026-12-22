@@ -1,0 +1,54 @@
+<div class="modal fade" id="fareModal" tabindex="-1" aria-labelledby="fareModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="fareForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="fareModalLabel">Add Fare Slab</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row gy-3">
+                        <div class="col-md-6">
+                            <label for="fareMode">Transport Mode <span class="text-danger">*</span></label>
+                            <select class="form-select" id="fareMode" name="fareMode"></select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="fareRoute">Only for route</label>
+                            <select class="form-select select2" id="fareRoute" name="fareRoute"></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="fareFromKm">From km <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="fareFromKm" name="fareFromKm" min="0" step="0.01" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="fareToKm">Up to km <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="fareToKm" name="fareToKm" min="0.01" step="0.01" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="fareAmount">Fare (&#8377;) <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="fareAmount" name="fareAmount" min="0" step="0.5" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="fareFrom">Effective from <span class="text-danger">*</span></label>
+                            <input type="date" class="form-control" id="fareFrom" name="fareFrom" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="fareTo">Effective to</label>
+                            <input type="date" class="form-control" id="fareTo" name="fareTo" />
+                        </div>
+                        <div class="col-12">
+                            <label for="fareDataSource">Data Source</label>
+                            <select class="form-select select2" id="fareDataSource" name="fareDataSource"></select>
+                        </div>
+                        <div class="col-12"><small class="text-secondary">A journey of exactly "Up to km" uses the next slab. Example slabs: 0-3 km, 3-6 km, 6-10 km.</small></div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-start">
+                    <button type="submit" class="btn btn-primary"><i class="fi fi-rr-disk me-2"></i>Save</button>
+                    <button type="button" id="btnSaveAddNewFare" class="btn btn-secondary"><i class="fi fi-rr-disk me-2"></i>Save &amp; Add Next Slab</button>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal"><i class="fi fi-rr-cross-circle me-2"></i>Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

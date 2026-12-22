@@ -1,0 +1,69 @@
+<div class="modal fade" id="routeModal" tabindex="-1" aria-labelledby="routeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="routeForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="routeModalLabel">Add Route</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row gy-3">
+                        <div class="col-md-4">
+                            <label for="routeNumber">Route Number <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="routeNumber" name="routeNumber" maxlength="20" placeholder="e.g. 101" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="routeMode">Transport Mode <span class="text-danger">*</span></label>
+                            <select class="form-select" id="routeMode" name="routeMode"></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="routeOperator">Operator <span class="text-danger">*</span></label>
+                            <select class="form-select" id="routeOperator" name="routeOperator"></select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="routeName">Route Name</label>
+                            <input type="text" class="form-control" id="routeName" name="routeName" maxlength="150" placeholder="e.g. Udhna Darwaja - Sachin GIDC" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="routeNameGu">Gujarati Name</label>
+                            <input type="text" class="form-control" id="routeNameGu" name="routeNameGu" maxlength="150" lang="gu" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="routeDataSource">Data Source</label>
+                            <select class="form-select select2" id="routeDataSource" name="routeDataSource"></select>
+                        </div>
+                        <div class="col-md-6 d-flex align-items-end">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="routeCircular">
+                                <label class="form-check-label" for="routeCircular">Circular route (ends where it starts)</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="routeStatus" checked>
+                                <label class="form-check-label" for="routeStatus">Active (shown on the website)</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="routeVerified">
+                                <label class="form-check-label" for="routeVerified">I checked this route today</label>
+                            </div>
+                            <small class="text-secondary" id="routeVerifiedText"></small>
+                        </div>
+                        <div class="col-12">
+                            <div class="alert alert-light mb-0 small">
+                                Start stop, end stop and length are set automatically from the route's stops.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-start">
+                    <button type="submit" class="btn btn-primary"><i class="fi fi-rr-disk me-2"></i>Save</button>
+                    <button type="button" id="btnSaveAddStops" class="btn btn-secondary"><i class="fi fi-rr-marker me-2"></i>Save &amp; Add Stops</button>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal"><i class="fi fi-rr-cross-circle me-2"></i>Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

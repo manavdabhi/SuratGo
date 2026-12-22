@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Routes";
+}
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Routes</h1>
+        <p>All City Bus and BRTS routes in Surat, with every stop in order.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="toolbar">
+        <div class="tabs" role="tablist" aria-label="Transport mode" id="modeTabs">
+            <button type="button" role="tab" class="tab is-active" aria-selected="true" data-mode="">All</button>
+        </div>
+        <div class="search-inline">
+            <label for="routeSearch" class="visually-hidden">Search routes</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z" /></svg>
+            <input type="search" id="routeSearch" placeholder="Route number, name or stop" maxlength="100" />
+        </div>
+    </div>
+
+    <p class="list-count" id="routeCount" aria-live="polite"></p>
+    <div class="route-grid" id="routeList"></div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/routes.js?@ViewData["jsVersion"]"></script>
+}

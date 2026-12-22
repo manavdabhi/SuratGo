@@ -1,0 +1,144 @@
+@{
+    string currentController = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SuratGo Admin</title>
+    <partial name="_CommonStyles" />
+    <link href="~/assets/plugins/select2/select2.min.css" rel="stylesheet" />
+    <link href="~/assets/plugins/datatables/datatables.bootstrap4.min.css" rel="stylesheet" />
+    <link href="~/assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+    <link href="~/css/site.css?@ViewData["jsVersion"]" rel="stylesheet" />
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body data-sidebar="light">
+    <!-- Hidden until route-guard.js confirms the user is an Admin -->
+    <div id="layout-wrapper" class="d-none">
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="navbar-brand-box">
+                        <a href="~/admin/dashboard" class="logo logo-dark d-flex align-items-center gap-2 text-decoration-none">
+                            <img src="~/assets/images/brand/suratgo-logo-red.png" alt="SuratGo" height="32" />
+                        </a>
+                    </div>
+                    <button type="button" class="btn btn-sm font-size-16 header-item waves-effect" id="vertical-menu-btn" aria-label="Toggle menu">
+                        <i class="fi fi-rr-menu-burger"></i>
+                    </button>
+                </div>
+                <div class="d-flex align-items-center">
+                    <a href="~/" class="btn header-item" title="Open public site"><i class="fi fi-rr-globe"></i></a>
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="~/assets/images/users/avatar.png" alt="">
+                            <span class="d-none d-xl-inline-block ms-1 fw-medium" id="headerUserName"></span>
+                            <i class="fi fi-rr-angle-small-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="page-header-user-dropdown">
+                            <button type="button" class="dropdown-item text-danger" onclick="AuthModule.logout()">
+                                <i class="fi fi-rr-sign-out-alt me-1"></i> Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar ========== -->
+        <div class="vertical-menu">
+            <div data-simplebar class="h-100">
+                <div id="sidebar-menu">
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="@(currentController == "Dashboard" ? "mm-active" : "")">
+                            <a href="~/admin/dashboard" class="waves-effect">
+                                <i class="fi fi-rr-dashboard-panel"></i><span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li class="menu-title">Master</li>
+                        <li class="@(currentController == "TransportMode" ? "mm-active" : "")">
+                            <a href="~/admin/transportmode" class="waves-effect">
+                                <i class="fi fi-rr-bus-alt"></i><span>Transport Mode</span>
+                            </a>
+                        </li>
+
+                        <li class="menu-title">Transport</li>
+                        <li class="@(currentController == "Stop" ? "mm-active" : "")">
+                            <a href="~/admin/stop" class="waves-effect">
+                                <i class="fi fi-rr-marker"></i><span>Stops</span>
+                            </a>
+                        </li>
+                        <li class="@(currentController == "StopLocation" ? "mm-active" : "")">
+                            <a href="~/admin/stoplocation" class="waves-effect">
+                                <i class="fi fi-rr-map-marker"></i><span>Stop Locations</span>
+                            </a>
+                        </li>
+                        <li class="@(currentController == "Route" ? "mm-active" : "")">
+                            <a href="~/admin/route" class="waves-effect">
+                                <i class="fi fi-rr-route"></i><span>Routes</span>
+                            </a>
+                        </li>
+                        <li class="@(currentController == "RouteStop" ? "mm-active" : "")">
+                            <a href="~/admin/routestop" class="waves-effect">
+                                <i class="fi fi-rr-map-marker"></i><span>Route Stops</span>
+                            </a>
+                        </li>
+                        <li class="@(currentController == "RouteFrequency" ? "mm-active" : "")">
+                            <a href="~/admin/routefrequency" class="waves-effect">
+                                <i class="fi fi-rr-clock"></i><span>Timetable</span>
+                            </a>
+                        </li>
+                        <li class="@(currentController == "FareRule" ? "mm-active" : "")">
+                            <a href="~/admin/farerule" class="waves-effect">
+                                <i class="fi fi-rr-ticket"></i><span>Fares</span>
+                            </a>
+                        </li>
+
+                        <li class="menu-title">Information</li>
+                        <li class="@(currentController == "Notice" ? "mm-active" : "")">
+                            <a href="~/admin/notice" class="waves-effect">
+                                <i class="fi fi-rr-megaphone"></i><span>Notices</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="page-content">
+                <div class="container-fluid">
+                    @RenderBody()
+                </div>
+            </div>
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <script>document.write(new Date().getFullYear())</script> © SuratGo - Admin
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <partial name="_CommonScripts" />
+    <script src="~/assets/plugins/metismenu/metisMenu.min.js"></script>
+    <script src="~/assets/plugins/simplebar/simplebar.min.js"></script>
+    <script src="~/assets/plugins/node-waves/waves.min.js"></script>
+    <script src="~/assets/plugins/select2/select2.min.js"></script>
+    <script src="~/assets/plugins/datatables/jquery.datatables.min.js"></script>
+    <script src="~/assets/plugins/datatables/datatables.bootstrap4.min.js"></script>
+    <script src="~/assets/js/app.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/route-guard.js?@ViewData["jsVersion"]"></script>
+    <script>
+        // Stop here (and leave the page hidden) unless the logged-in user is an Admin.
+        if (RouteGuard.checkAdminAccess()) {
+            $("#layout-wrapper").removeClass("d-none");
+            $("#headerUserName").text(AuthModule.getUser()?.name || "");
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

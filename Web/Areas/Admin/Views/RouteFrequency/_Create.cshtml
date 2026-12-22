@@ -1,0 +1,55 @@
+<div class="modal fade" id="rfModal" tabindex="-1" aria-labelledby="rfModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <form id="rfForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="rfModalLabel">Add Timetable Row</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row gy-3">
+                        <div class="col-12">
+                            <label for="rfRoute">Route <span class="text-danger">*</span></label>
+                            <select class="form-select select2" id="rfRoute" name="rfRoute"></select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="rfDay">Day <span class="text-danger">*</span></label>
+                            <select class="form-select" id="rfDay" name="rfDay"></select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="rfDirection">Direction <span class="text-danger">*</span></label>
+                            <select class="form-select" id="rfDirection" name="rfDirection">
+                                <option value="1">Outbound (1)</option>
+                                <option value="2">Return (2)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="rfStart">From <span class="text-danger">*</span></label>
+                            <input type="time" class="form-control" id="rfStart" name="rfStart" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="rfEnd">To <span class="text-danger">*</span></label>
+                            <input type="time" class="form-control" id="rfEnd" name="rfEnd" />
+                        </div>
+                        <div class="col-md-4">
+                            <label for="rfHeadway">Bus every (min) <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="rfHeadway" name="rfHeadway" min="1" max="240" step="1" />
+                        </div>
+                        <div class="col-12" id="rfBothWrap">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="rfBoth" checked>
+                                <label class="form-check-label" for="rfBoth">Also add the same row for the other direction</label>
+                            </div>
+                        </div>
+                        <div class="col-12"><small class="text-secondary" id="rfPreview"></small></div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-start">
+                    <button type="submit" class="btn btn-primary"><i class="fi fi-rr-disk me-2"></i>Save</button>
+                    <button type="button" id="btnSaveAddNewRf" class="btn btn-secondary"><i class="fi fi-rr-disk me-2"></i>Save &amp; Add New</button>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal"><i class="fi fi-rr-cross-circle me-2"></i>Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

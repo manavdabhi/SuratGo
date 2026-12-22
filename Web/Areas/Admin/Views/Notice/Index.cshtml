@@ -1,0 +1,42 @@
+@{
+    ViewData["Title"] = "Notices";
+}
+
+<div class="page-title-box d-sm-flex align-items-center justify-content-between">
+    <div>
+        <h4 class="mb-1">Notices</h4>
+        <p class="m-0 text-secondary">Diversions, delays, cancellations and general news shown on the website</p>
+    </div>
+    <div class="page-title-right">
+        <button type="button" class="btn btn-primary text-nowrap" onclick="NoticeCreateModule.openModal()">
+            <i class="fi fi-rr-plus-small me-2"></i>Add Notice
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <table id="tblNotice" class="table table-hover align-middle w-100">
+            <thead>
+                <tr class="bg-light">
+                    <th class="text-center">Action</th>
+                    <th>Title</th>
+                    <th>Type</th>
+                    <th>Route / Stop</th>
+                    <th>Starts</th>
+                    <th>Ends</th>
+                    <th>Showing</th>
+                    <th class="text-center">On</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<partial name="_Create" />
+
+@section Scripts {
+    <script src="~/js/notice/notice.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/notice/notice-create.js?@ViewData["jsVersion"]"></script>
+}

@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "Fares";
+}
+
+<div class="page-title-box d-sm-flex align-items-center justify-content-between">
+    <div>
+        <h4 class="mb-1">Fares</h4>
+        <p class="m-0 text-secondary">Fare slabs by distance. To change fares from a date, give the old slabs an end date and add new ones.</p>
+    </div>
+    <div class="page-title-right">
+        <button type="button" class="btn btn-primary text-nowrap" onclick="FareRuleCreateModule.openModal()">
+            <i class="fi fi-rr-plus-small me-2"></i>Add Fare Slab
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <table id="tblFareRule" class="table table-hover align-middle w-100">
+            <thead>
+                <tr class="bg-light">
+                    <th class="text-center">Action</th>
+                    <th>Mode</th>
+                    <th>Route</th>
+                    <th>From km</th>
+                    <th>Up to km</th>
+                    <th>Fare</th>
+                    <th>Effective from</th>
+                    <th>Effective to</th>
+                    <th>In force</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<partial name="_Create" />
+
+@section Scripts {
+    <script src="~/js/fare-rule/fare-rule.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/fare-rule/fare-rule-create.js?@ViewData["jsVersion"]"></script>
+}

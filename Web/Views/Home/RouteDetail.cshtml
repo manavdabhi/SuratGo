@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Route";
+}
+
+<section class="page-banner">
+    <div class="container route-hero" id="routeHero">
+        <h1 id="routeTitle">Route</h1>
+        <p id="routeSubtitle"></p>
+    </div>
+</section>
+
+<div class="container" id="routePage" data-route-id="@ViewData["RouteId"]">
+    <div class="detail-layout">
+        <section class="panel panel--flush" aria-labelledby="stopsHeading">
+            <div class="panel-head">
+                <h2 id="stopsHeading">Stops</h2>
+                <div class="tabs tabs--small" role="tablist" aria-label="Direction" id="directionTabs"></div>
+            </div>
+            <ol class="timeline" id="stopList"></ol>
+        </section>
+
+        <aside class="side-stack">
+            <section class="panel panel--flush">
+                <div class="panel-head"><h2>Route info</h2></div>
+                <dl class="facts" id="routeFacts"></dl>
+            </section>
+            <section class="panel panel--flush">
+                <div class="panel-head">
+                    <h2>How often</h2>
+                    <a class="link-blue" id="scheduleLink" href="/schedules">All times &rarr;</a>
+                </div>
+                <div id="frequencyTable"></div>
+            </section>
+        </aside>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/route-detail.js?@ViewData["jsVersion"]"></script>
+}

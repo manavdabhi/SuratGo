@@ -1,0 +1,47 @@
+@{
+    ViewData["Title"] = "Register";
+}
+
+@section Styles {
+    <link href="~/assets/plugins/toastr/toastr.min.css" rel="stylesheet" />
+}
+
+<section class="auth-wrap">
+    <div class="auth-card auth-card--wide">
+        <img src="~/assets/images/brand/suratgo-logo-red.png" alt="SuratGo" class="auth-logo" />
+        <h1>Create an account</h1>
+        <p class="auth-sub">You can search without an account. An account lets you save favourites.</p>
+
+        <form id="registerForm" novalidate>
+            <div class="form-group">
+                <label for="name">Full name</label>
+                <input type="text" class="form-control" id="name" name="name" maxlength="100" autocomplete="name" />
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" class="form-control" id="email" name="email" maxlength="150" autocomplete="email" />
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                <input type="tel" class="form-control" id="phone" name="phone" maxlength="15" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" class="form-control" id="password" name="password" autocomplete="new-password" />
+                <div class="form-hint">At least 6 characters, with a lowercase letter and a digit.</div>
+            </div>
+            <div class="form-group">
+                <label for="confirmPassword">Confirm password</label>
+                <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" autocomplete="new-password" />
+            </div>
+            <button type="submit" class="btn-navy btn-block">Register</button>
+        </form>
+
+        <p class="auth-foot">Already registered? <a href="~/account/login">Login</a></p>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_CommonScripts" />
+    <script src="~/js/account/register.js?@ViewData["jsVersion"]"></script>
+}

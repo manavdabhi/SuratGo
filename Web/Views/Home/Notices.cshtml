@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Latest Updates";
+}
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Latest Updates</h1>
+        <p>Diversions, delays, cancellations and holiday timings.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="notice-list" id="noticeList" aria-live="polite"></div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/notices.js?@ViewData["jsVersion"]"></script>
+}
