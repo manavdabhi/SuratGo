@@ -105,6 +105,7 @@ const StopCreateModule = (() => {
             id: stopId,
             name: $("#stopName").val().trim(),
             name_gu: $("#stopNameGu").val().trim() || null,
+            name_hi: $("#stopNameHi").val().trim() || null,
             stop_code: $("#stopCode").val().trim() || null,
             area_id: lov.numberOrNull($("#stopArea").val()),
             latitude: lov.numberOrNull($("#stopLatitude").val()),
@@ -143,6 +144,7 @@ const StopCreateModule = (() => {
                 resetForm();
                 $("#stopName").val(data.name);
                 $("#stopNameGu").val(data.name_gu || "");
+                $("#stopNameHi").val(data.name_hi || "");
                 $("#stopCode").val(data.stop_code || "");
                 $("#stopArea").val(data.area_id ?? "").trigger("change");
                 $("#stopLatitude").val(data.latitude ?? "");

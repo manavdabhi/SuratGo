@@ -189,6 +189,7 @@ CREATE TABLE stop (
     id                  integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     name                varchar(150)     NOT NULL,
     name_gu             varchar(150),
+    name_hi             varchar(150),
     stop_code           varchar(20),
     area_id             integer,
     latitude            double precision,        -- empty until the stop is placed on a map
@@ -221,6 +222,7 @@ CREATE TABLE route (
     route_number        varchar(20)  NOT NULL,
     name                varchar(150),
     name_gu             varchar(150),
+    name_hi             varchar(150),
     transport_mode_id   smallint     NOT NULL,
     operator_id         integer      NOT NULL,
     origin_stop_id      integer,

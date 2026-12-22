@@ -87,6 +87,7 @@ const RouteCreateModule = (() => {
             route_number: $("#routeNumber").val().trim(),
             name: $("#routeName").val().trim() || null,
             name_gu: $("#routeNameGu").val().trim() || null,
+            name_hi: $("#routeNameHi").val().trim() || null,
             transport_mode_id: Number($("#routeMode").val()),
             operator_id: Number($("#routeOperator").val()),
             is_circular: $("#routeCircular").is(":checked"),
@@ -125,6 +126,7 @@ const RouteCreateModule = (() => {
                 $("#routeNumber").val(data.route_number);
                 $("#routeName").val(data.name || "");
                 $("#routeNameGu").val(data.name_gu || "");
+                $("#routeNameHi").val(data.name_hi || "");
                 $("#routeMode").val(data.transport_mode_id);
                 $("#routeOperator").val(data.operator_id);
                 $("#routeDataSource").val(data.data_source_id ?? "").trigger("change");

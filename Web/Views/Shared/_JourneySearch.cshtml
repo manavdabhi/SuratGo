@@ -20,10 +20,14 @@
         </div>
     </div>
 
-    <div class="search-date">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 7h14v11H5V9Zm2 3v2h2v-2H7Zm4 0v2h2v-2h-2Zm4 0v2h2v-2h-2Z" /></svg>
-        <label for="travelDate" class="visually-hidden">Travel date</label>
-        <select id="travelDate" name="date"></select>
+    <div class="date-picker" id="datePicker">
+        <button type="button" class="date-btn" id="dateButton" aria-haspopup="dialog" aria-expanded="false" aria-controls="datePanel">
+            <span class="date-tile" aria-hidden="true"><small id="dateTileMonth"></small><b id="dateTileDay"></b></span>
+            <span class="date-text"><small>Travel date</small><strong id="dateText"></strong></span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <input type="hidden" id="travelDate" name="date" />
+        <div class="date-panel" id="datePanel" role="dialog" aria-label="Choose travel date" hidden></div>
     </div>
 
     <button type="submit" class="btn-navy">

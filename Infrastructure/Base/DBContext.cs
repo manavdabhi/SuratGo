@@ -39,6 +39,7 @@ namespace Infrastructure.Base
         // Information
         public DbSet<CityService> CityServices { get; set; }
         public DbSet<Notice> Notices { get; set; }
+        public DbSet<TransitMap> TransitMaps { get; set; }
 
         // User data
         public DbSet<FavouriteStop> FavouriteStops { get; set; }

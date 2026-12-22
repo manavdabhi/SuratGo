@@ -28,7 +28,6 @@
                     h("span", { class: "timeline-dot", "aria-hidden": "true" }),
                     h("div", { class: "timeline-body" },
                         h("a", { href: `/stops/${s.stop_id}` }, s.name),
-                        s.name_gu ? h("span", { class: "muted", lang: "gu" }, s.name_gu) : null,
                         i === 0 ? h("small", { class: "ride-tag" }, "Get on") : i === stops.length - 1 ? h("small", { class: "ride-tag" }, "Get off") : null),
                     h("span", { class: "timeline-meta" }, s.minutes !== null && s.minutes !== undefined ? `${s.minutes} min` : "")))));
     }
@@ -113,7 +112,7 @@
 
         document.getElementById("journeyHead").hidden = false;
         document.getElementById("journeyTitle").textContent = `${params.get("fromName") || "From"} \u2192 ${params.get("toName") || "To"}`;
-        document.title = params.get("fromName") && params.get("toName") ? `${params.get("fromName")} to ${params.get("toName")} - SuratGo` : "Journey - SuratGo";
+        document.title = params.get("fromName") && params.get("toName") ? `${params.get("fromName")} \u2192 ${params.get("toName")} - SuratGo` : "Journey - SuratGo";
         SgUi.show(results, SgUi.loading("Finding buses..."));
 
         try {

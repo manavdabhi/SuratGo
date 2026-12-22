@@ -52,6 +52,10 @@ The steps below do the same by hand.
    4. `05_sitilink_routes.sql` - the official Sitilink routes and stops (see "Official data" below)
    5. `06_fare_rules_2023.sql` - fare bands from the SMC revision of 1 Sep 2023 (see "Fares" below)
    6. `07_stop_location_source.sql`, then `08_osm_stop_locations.sql` - stop positions from OpenStreetMap (see "Transit map" below)
+   7. `09_languages.sql` - Gujarati and Hindi names of stops and routes (see "Languages and theme" below)
+   8. `10_transit_map.sql` - saved versions of the transit map
+
+   Database made before 22-12-2026: run `09_languages.sql`, `10_transit_map.sql`, `language_names.sql`, `stop_search.sql`, `route_list.sql`.
 
    Existing database (made before 21-12-2026): run `03_remove_sample_data.sql`, `04_stop_location_optional.sql`, `05_sitilink_routes.sql`, `fare_rule_list.sql`, `06_fare_rules_2023.sql`, `07_stop_location_source.sql`, `08_osm_stop_locations.sql`, then the functions `journey_leg.sql`, `journey_search.sql`, `map_data.sql`.
    `02_sample_data.sql` (made-up routes, timings and fares) is only for testing an empty database; do not load it next to real data.
@@ -105,7 +109,7 @@ set **API** and **Web** to *Start*. Then press F5.
   controllers check these names to return friendly messages.
 - C# properties mirror columns: `Is_active`, `Name_gu`, `Modified_by` (same style as Mulyankan).
 - Each admin module = API controller + repository + `<table>_selectall.sql` + `Index.cshtml` + `_Create.cshtml` + two JS files.
-- Gujarati names go in `*_gu` columns and are optional.
+- Gujarati names go in `*_gu` columns and Hindi names in `*_hi` columns. Both are optional.
 - Bus timings are from the published timetable, not live GPS; the site says so.
 
 ## Public website
@@ -142,6 +146,7 @@ timed from when the one before it arrives.
 | Route Stops | `/admin/routestop?routeId=` | `js/route-stop/route-stop.js` | `GET/PUT route/{id}/stops` |
 | Timetable | `/admin/routefrequency?routeId=` | `js/route-frequency/*` | `route-frequency` |
 | Fares | `/admin/farerule` | `js/fare-rule/*` | `fare` |
+| Transit Map | `/admin/transitmap` | `js/transit-map/transit-map.js` | `map/transit`, `map/transit/history` |
 | Notices | `/admin/notice` | `js/notice/*` | `notice` |
 
 Order for a new route: stops → route → route stops (both directions, km and minutes from the first stop) → timetable → check fare slabs.
@@ -167,7 +172,7 @@ Then run `05_sitilink_routes.sql`. It replaces the routes and stops of its last 
 | 94 routes (UP = direction 1, DOWN = direction 2), 978 stops, stop order | Stop locations (latitude / longitude are now optional) |
 | Travel time from the first stop (`minutes_from_start`) | Distances in km, so journey fares show "-" |
 | | Timetable (`route_frequency`), so no next-bus times |
-| | Fare slabs, Gujarati names, platform numbers |
+| | Fare slabs, Gujarati and Hindi names, platform numbers |
 
 Rules the importer follows:
 - Route numbers under 100 are loaded as BRTS; 100+, `BAPS-x` and `SDB-x` as City Bus. Change a route's mode in Admin > Routes if this is wrong.
@@ -188,7 +193,19 @@ Not loaded because no usable source was found:
 - **Timetable**: suratsitilink.org had an invalid security certificate and my.sitilink.in did not respond.
   The only other copy is a third-party site whose terms forbid copying its data.
 - **Stop locations / km**: OpenStreetMap has only ~11 named bus stops in Surat. Guessing locations from names was not done.
-- **Gujarati names**: no open source.
+- **Official Gujarati / Hindi names**: no open source. The names in `09_languages.sql` are transliterations made for this project.
+
+## Languages and theme
+
+The first visit asks for a language: Gujarati, Hindi or English. The globe button in the header changes it later, and the
+button beside it switches light and dark. Both choices are kept in cookies (`sg_lang`, `sg_theme`). The logo is never translated.
+
+- `js/i18n.js` translates the page as it is drawn; the wording is in `js/i18n-texts.js`. Add new English text there with its Gujarati and Hindi.
+- Stop and route names come from the database (`GET api/language/names?lang=gu|hi`) and can be changed in Admin > Stops / Routes.
+  Browsers keep the names for up to 12 hours.
+- `09_languages.sql` is made by `import/translate_names.py` from the word list `import/name_words_gu.txt`. It only fills empty names,
+  so names typed by the admin are kept. Run it again after loading a new Sitilink PDF.
+- Notices are shown in the language they were typed in. The admin panel is in English.
 
 ## Transit map (`/map`)
 
@@ -208,6 +225,14 @@ python transit_map_trace.py transit_map_source.png ../../../Web/wwwroot/assets/i
 
 Place names were read from a small picture; one name between Parvat Patiya and Kumbharia was unreadable and is left out.
 If Sitilink gives the original map file (PDF / GIS), use that instead.
+
+### Editing the map (Admin > Transit Map)
+
+The admin can move, rename, add and delete place names and BRTS / City Bus / HMC lines. The editor shows Surat only
+(the switch above the map shows the towns around it). Each save is a new row in `transit_map`; the newest is live, and
+**Versions** opens an older one or the original. Rivers, roads, railways and boundaries come from the SVG and are not editable.
+Editing a line changes only the picture, not the route data used by the journey search. The map drawing code is shared
+by both pages: `js/transit-view.js`.
 
 ### Stop positions (admin only, not shown on the public map)
 

@@ -27,8 +27,7 @@
         SgUi.show(stopList, stops.map((s, i) => h("li", { class: "timeline-item" + (i === 0 || i === stops.length - 1 ? " is-end" : "") },
             h("span", { class: "timeline-dot", "aria-hidden": "true" }),
             h("div", { class: "timeline-body" },
-                h("a", { href: `/stops/${s.stop_id}` }, s.name),
-                s.name_gu ? h("span", { class: "muted", lang: "gu" }, s.name_gu) : null),
+                h("a", { href: `/stops/${s.stop_id}` }, s.name)),
             h("span", { class: "timeline-meta" },
                 s.minutes !== null ? `${s.minutes} min` : "",
                 s.distance_km !== null ? h("small", null, SgFmt.km(s.distance_km)) : null))));

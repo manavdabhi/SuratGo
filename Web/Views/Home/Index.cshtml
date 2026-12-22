@@ -30,28 +30,28 @@
             <span class="quick-icon quick-icon--navy">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a3 3 0 0 1 3 3v12a2 2 0 0 1-1 1.7V21a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-2H8v2a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-2.3A2 2 0 0 1 4 17V5a3 3 0 0 1 3-3Zm0 2.5a1 1 0 0 0-1 1V11h12V5.5a1 1 0 0 0-1-1H7Zm1 9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM9 1h6v1H9z" /></svg>
             </span>
-            <span class="quick-label">View All<br />Routes</span>
+            <span class="quick-label" data-i18n="viewRoutes">View All<br />Routes</span>
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
         <a class="quick-card" href="~/schedules">
             <span class="quick-icon quick-icon--red">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
             </span>
-            <span class="quick-label">Check<br />Schedules</span>
+            <span class="quick-label" data-i18n="checkSchedules">Check<br />Schedules</span>
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
         <a class="quick-card" href="~/fares">
             <span class="quick-icon quick-icon--wallet">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path class="w-back" d="M4 7.5 16.5 3.2a1.5 1.5 0 0 1 1.9 1L19.5 7H4Z" /><rect class="w-body" x="2.5" y="7" width="19" height="13.5" rx="2.5" /><path class="w-flap" d="M15 11.5h6.5v5H15a2.5 2.5 0 0 1 0-5Z" /><circle class="w-dot" cx="15.5" cy="14" r="1" /></svg>
             </span>
-            <span class="quick-label">Fare<br />Information</span>
+            <span class="quick-label" data-i18n="fareInformation">Fare<br />Information</span>
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
         <a class="quick-card" href="~/help">
             <span class="quick-icon quick-icon--navy">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9 9 0 0 0-9 9v5a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1H5a7 7 0 0 1 14 0h-2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h1.9A3 3 0 0 1 16 21h-2.3a1.5 1.5 0 1 0 0 2H16a5 5 0 0 0 5-5v-7a9 9 0 0 0-9-9Z" /></svg>
             </span>
-            <span class="quick-label">Help &amp;<br />Support</span>
+            <span class="quick-label" data-i18n="helpSupport">Help &amp;<br />Support</span>
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
     </section>
@@ -81,6 +81,7 @@
 
 @section Scripts {
     <script src="~/js/stop-picker.js?@ViewData["jsVersion"]"></script>
+    <script src="~/js/date-picker.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/journey-form.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/home.js?@ViewData["jsVersion"]"></script>
 }

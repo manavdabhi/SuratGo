@@ -9,9 +9,14 @@
         currentController == "Home" && actions.Contains(currentAction) ? "nav-link is-active" : "nav-link";
     string? NavCurrent(params string[] actions) =>
         currentController == "Home" && actions.Contains(currentAction) ? "page" : null;
+
+    // Chosen by the visitor (public.js, i18n.js). Read here so the page opens in the right language and colours at once.
+    string? langCookie = Context.Request.Cookies["sg_lang"];
+    string lang = langCookie is "gu" or "hi" ? langCookie : "en";
+    string theme = Context.Request.Cookies["sg_theme"] == "dark" ? "dark" : "light";
 }
 <!DOCTYPE html>
-<html lang="en">
+<html lang="@lang" data-theme="@theme">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -28,6 +33,11 @@
         // Where the API lives. Development: https://localhost:7101/  Server: /api/
         var ConfigApiUrl = '@Configuration["ApiUrl"]';
     </script>
+    @if (lang != "en")
+    {
+        <script src="~/js/i18n-texts.js?@ViewData["jsVersion"]"></script>
+    }
+    <script src="~/js/i18n.js?@ViewData["jsVersion"]"></script>
 </head>
 <body class="@(isHome ? "page-home" : "page-inner") @ViewData["BodyClass"]">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -52,6 +62,17 @@
                 <a class="@NavClass("Fares")" aria-current="@NavCurrent("Fares")" href="~/fares">Fare Info</a>
                 <a class="@NavClass("Help", "Notices")" aria-current="@NavCurrent("Help", "Notices")" href="~/help">Help</a>
             </nav>
+
+            <div class="header-tools">
+                <button type="button" class="tool-btn" id="btnTheme" aria-label="@(theme == "dark" ? "Light mode" : "Dark mode")" title="@(theme == "dark" ? "Light mode" : "Dark mode")">
+                    <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.7.7 0 0 0-.9-.9A10 10 0 1 0 21.4 15.5a.7.7 0 0 0-.9-.9Z" /></svg>
+                    <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" /><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+                </button>
+                <button type="button" class="tool-btn tool-btn--lang" id="btnLang" aria-haspopup="dialog" aria-label="Language" title="Language">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.6 2.4 3.9 5.4 3.9 9s-1.3 6.6-3.9 9m0-18C9.4 5.4 8.1 8.4 8.1 12s1.3 6.6 3.9 9M3.4 9h17.2M3.4 15h17.2" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>
+                    <span data-no-i18n>@(lang == "gu" ? "ગુ" : lang == "hi" ? "हि" : "EN")</span>
+                </button>
+            </div>
 
             <div class="header-account">
                 <!-- Nobody logged in -->
@@ -107,6 +128,17 @@
         </div>
         <p class="footer-note">&copy; @DateTime.Now.Year SuratGo &middot; Bus timings come from the published timetable, not live GPS.</p>
     </footer>
+
+    <!-- Language choice: opens by itself on the first visit, and from the globe button. Shown in all three languages on purpose. -->
+    <dialog class="lang-dialog" id="langDialog" aria-labelledby="langTitle" data-no-i18n>
+        <img src="~/assets/images/brand/suratgo-logo-red-header.png" alt="SuratGo" class="lang-logo brand-logo" />
+        <h2 id="langTitle"><span lang="gu">ભાષા પસંદ કરો</span><span lang="hi">भाषा चुनें</span><span lang="en">Choose your language</span></h2>
+        <div class="lang-options">
+            <button type="button" class="lang-option" data-lang="gu" lang="gu"><span class="lang-letter" aria-hidden="true">ક</span>ગુજરાતી</button>
+            <button type="button" class="lang-option" data-lang="hi" lang="hi"><span class="lang-letter" aria-hidden="true">क</span>हिन्दी</button>
+            <button type="button" class="lang-option" data-lang="en" lang="en"><span class="lang-letter" aria-hidden="true">A</span>English</button>
+        </div>
+    </dialog>
 
     <div class="toast-area" id="toastArea" aria-live="polite"></div>
 

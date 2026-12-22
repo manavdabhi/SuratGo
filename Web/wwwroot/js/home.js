@@ -17,7 +17,7 @@
             SgUi.show(list, notices.map(n => h("li", null,
                 h("span", { class: "dot" }),
                 h("time", { datetime: n.starts_at }, SgFmt.date(n.starts_at)),
-                h("span", null, n.message))));
+                h("span", { "data-no-i18n": "" }, n.message))));
         }
         catch (error) {
             SgUi.show(list, h("li", { class: "updates-empty" }, error.message));

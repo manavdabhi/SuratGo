@@ -309,6 +309,7 @@ namespace Api.Controllers
             route.Route_number = route.Route_number.Trim().ToUpperInvariant();
             route.Name = string.IsNullOrWhiteSpace(route.Name) ? null : route.Name.Trim();
             route.Name_gu = string.IsNullOrWhiteSpace(route.Name_gu) ? null : route.Name_gu.Trim();
+            route.Name_hi = string.IsNullOrWhiteSpace(route.Name_hi) ? null : route.Name_hi.Trim();
         }
 
         private async Task<string?> CheckReferences(RouteRequest request)

@@ -15,6 +15,9 @@ namespace Core.Domain
         [Column("name_gu")]
         public string? Name_gu { get; set; }
 
+        [Column("name_hi")]
+        public string? Name_hi { get; set; }
+
         [Column("stop_code")]
         public string? Stop_code { get; set; }
 

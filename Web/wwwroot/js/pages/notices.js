@@ -10,8 +10,8 @@
             h("div", { class: "notice-top" },
                 h("span", { class: "tag tag--" + (n.notice_type || "General").toLowerCase() }, n.notice_type),
                 h("span", { class: "muted" }, period)),
-            h("h2", null, n.title),
-            h("p", null, n.message),
+            h("h2", { "data-no-i18n": "" }, n.title),
+            h("p", { "data-no-i18n": "" }, n.message),
             n.route_id ? h("a", { class: "link-blue", href: `/routes/${n.route_id}` }, `Route ${n.route_number} \u2192`) : null,
             n.stop_name ? h("p", { class: "muted" }, "Stop: ", n.stop_name) : null);
     }

@@ -18,6 +18,9 @@ namespace Core.Domain
         [Column("name_gu")]
         public string? Name_gu { get; set; }
 
+        [Column("name_hi")]
+        public string? Name_hi { get; set; }
+
         [Column("transport_mode_id")]
         public short Transport_mode_id { get; set; }
 

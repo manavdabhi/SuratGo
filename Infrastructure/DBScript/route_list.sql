@@ -28,9 +28,9 @@ AS $BODY$
            AND (_transport_mode_id IS NULL OR r.transport_mode_id = _transport_mode_id)
            AND (t.q IS NULL
                 OR r.route_number ILIKE t.q || '%'
-                OR r.name ILIKE '%' || t.q || '%'
+                OR r.name ILIKE '%' || t.q || '%' OR r.name_gu ILIKE '%' || t.q || '%' OR r.name_hi ILIKE '%' || t.q || '%'
                 OR EXISTS (SELECT 1 FROM route_stop rs JOIN stop s ON s.id = rs.stop_id
                             WHERE rs.route_id = r.id
-                              AND (s.name ILIKE '%' || t.q || '%' OR s.name_gu ILIKE '%' || t.q || '%')))
+                              AND (s.name ILIKE '%' || t.q || '%' OR s.name_gu ILIKE '%' || t.q || '%' OR s.name_hi ILIKE '%' || t.q || '%')))
       ) x;
 $BODY$;

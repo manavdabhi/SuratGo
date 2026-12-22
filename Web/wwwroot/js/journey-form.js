@@ -1,10 +1,8 @@
 /**
  * journey-form.js - the From / To / date search box (home page and journey results page).
- * Needs sg-core.js and stop-picker.js. Expects #searchForm, #fromStop, #toStop, #travelDate, #btnSwap, #searchError.
+ * Needs sg-core.js, stop-picker.js and date-picker.js. Expects #searchForm, #fromStop, #toStop, #travelDate, #btnSwap, #searchError.
  */
 const JourneyForm = (() => {
-
-    const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
     function init() {
         const form = document.getElementById("searchForm");
@@ -12,26 +10,18 @@ const JourneyForm = (() => {
 
         const fromInput = document.getElementById("fromStop");
         const toInput = document.getElementById("toStop");
-        const dateSelect = document.getElementById("travelDate");
+        const datePicker = DatePicker.attach(document.getElementById("datePicker"));
         const errorBox = document.getElementById("searchError");
         const swapBtn = document.getElementById("btnSwap");
 
         const fromPicker = StopPicker.attach(fromInput);
         const toPicker = StopPicker.attach(toInput);
 
-        // Today + next 6 days
-        const today = new Date();
-        for (let i = 0; i < 7; i++) {
-            const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i);
-            const label = i === 0 ? "Today" : i === 1 ? "Tomorrow" : `${DAYS[d.getDay()]}, ${d.getDate()} ${SgFmt.MONTHS[d.getMonth()]}`;
-            dateSelect.add(new Option(label, SgFmt.isoDate(d)));
-        }
-
         // Prefill from the address bar (?from=2&fromName=..&to=7&toName=..&date=..)
         const params = new URLSearchParams(window.location.search);
         if (params.get("from") && params.get("fromName")) fromPicker.setStop({ id: params.get("from"), name: params.get("fromName") });
         if (params.get("to") && params.get("toName")) toPicker.setStop({ id: params.get("to"), name: params.get("toName") });
-        if (params.get("date") && [...dateSelect.options].some(o => o.value === params.get("date"))) dateSelect.value = params.get("date");
+        if (params.get("date")) datePicker.set(params.get("date"));
 
         function showError(message, input) {
             errorBox.textContent = message;
@@ -87,12 +77,12 @@ const JourneyForm = (() => {
             if (String(from.id) === String(to.id)) return showError("From and To cannot be the same stop.", toInput);
 
             const query = new URLSearchParams({
-                from: from.id, fromName: from.name, to: to.id, toName: to.name, date: dateSelect.value
+                from: from.id, fromName: from.name, to: to.id, toName: to.name, date: datePicker.value()
             });
             window.location.href = "/journey?" + query.toString();
         });
 
-        return { fromPicker, toPicker, dateSelect, form };
+        return { fromPicker, toPicker, datePicker, form };
     }
 
     return { init };

@@ -13,6 +13,9 @@ namespace Core.Request
         [MaxLength(150, ErrorMessage = "Max length reached for Gujarati name.")]
         public string? Name_gu { get; set; }
 
+        [MaxLength(150, ErrorMessage = "Max length reached for Hindi name.")]
+        public string? Name_hi { get; set; }
+
         [MaxLength(20, ErrorMessage = "Max length reached for Stop code.")]
         public string? Stop_code { get; set; }
 

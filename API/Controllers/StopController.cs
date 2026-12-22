@@ -279,6 +279,7 @@ namespace Api.Controllers
         {
             stop.Name = stop.Name.Trim();
             stop.Name_gu = string.IsNullOrWhiteSpace(stop.Name_gu) ? null : stop.Name_gu.Trim();
+            stop.Name_hi = string.IsNullOrWhiteSpace(stop.Name_hi) ? null : stop.Name_hi.Trim();
             stop.Stop_code = string.IsNullOrWhiteSpace(stop.Stop_code) ? null : stop.Stop_code.Trim().ToUpperInvariant();
         }
 

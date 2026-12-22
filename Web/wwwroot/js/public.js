@@ -1,6 +1,6 @@
 /**
  * public.js - SuratGo public website (plain JavaScript, no libraries).
- * Mobile menu, logged-in state in the header, logout, and small toast messages.
+ * Language popup, dark / light colours, mobile menu, logged-in state in the header, logout, and small toast messages.
  */
 const SuratGo = (() => {
 
@@ -48,6 +48,37 @@ const SuratGo = (() => {
             const open = nav.classList.toggle("is-open");
             toggle.setAttribute("aria-expanded", String(open));
             toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        });
+    }
+
+    /** Opens on the first visit (no language chosen yet) and from the globe button. */
+    function initLanguage() {
+        const dialog = document.getElementById("langDialog");
+        dialog.querySelectorAll(".lang-option").forEach(b => {
+            if (I18n.chosen() && b.dataset.lang === I18n.lang) b.setAttribute("aria-current", "true");
+            b.addEventListener("click", async () => {
+                dialog.classList.add("is-busy");
+                b.classList.add("is-picked");
+                if (b.dataset.lang === I18n.lang) { I18n.setCookie("sg_lang", b.dataset.lang); dialog.close(); dialog.classList.remove("is-busy"); return; }
+                await I18n.choose(b.dataset.lang);
+            });
+        });
+        // Clicking outside closes it, but only once a language has been chosen
+        dialog.addEventListener("click", e => { if (e.target === dialog && I18n.chosen()) dialog.close(); });
+        dialog.addEventListener("cancel", () => { if (!I18n.chosen()) I18n.setCookie("sg_lang", I18n.lang); });
+        document.getElementById("btnLang").addEventListener("click", () => dialog.showModal());
+        if (!I18n.chosen()) dialog.showModal();
+    }
+
+    function initTheme() {
+        const btn = document.getElementById("btnTheme"), root = document.documentElement;
+        btn.addEventListener("click", () => {
+            const dark = root.dataset.theme !== "dark";
+            root.dataset.theme = dark ? "dark" : "light";
+            I18n.setCookie("sg_theme", root.dataset.theme);
+            const label = I18n.tr(dark ? "Light mode" : "Dark mode");
+            btn.setAttribute("aria-label", label);
+            btn.title = label;
         });
     }
 
@@ -108,6 +139,8 @@ const SuratGo = (() => {
     }
 
     document.addEventListener("DOMContentLoaded", () => {
+        initLanguage();
+        initTheme();
         initMobileMenu();
         initAccount();
         showStoredMessage();

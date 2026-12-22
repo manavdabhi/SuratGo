@@ -1,0 +1,95 @@
+# Gujarati spelling of every word used in Sitilink's stop and route names (WORD=ગુજરાતી, _ = space).
+# translate_names.py builds the Gujarati and Hindi names from this list.
+# These spellings were typed for SuratGo; they are not from Sitilink. Correct a word here, or one stop in Admin > Stops.
+AAI=આઈ AAKASH=આકાશ AAMBAWADI=આંબાવાડી AASHIRWAD=આશીર્વાદ AASPAS=આસપાસ AAWAS=આવાસ ABHISHEK=અભિષેક ABHVA=આભવા ABRAMA=અબ્રામા ACADEMY=એકેડેમી
+ADAJAN=અડાજણ ADARSH=આદર્શ AGAM=આગમ AGARWAL=અગ્રવાલ AGASHI=અગાસી AIRPORT=એરપોર્ટ AJRAMAR=અજરામર AKHAND=અખંડ AKSHARDEEP=અક્ષરદીપ AKSHARDHAM=અક્ષરધામ
+AL=અલ ALFA=આલ્ફા ALFESANI=અલ્ફેસાની ALKAPURI=અલકાપુરી ALPINE=આલ્પાઇન ALTHAN=અલથાણ AMAZIA=અમેઝિયા AMEZIA=અમેઝિયા AMBE=અંબે AMBEDKAR=આંબેડકર AMBIKA=અંબિકા
+AMIDHARA=અમીધારા AMIN=અમીન AMROLI=અમરોલી AMRUT=અમૃત AMUSEMENT=એમ્યુઝમેન્ટ AMUZEMENT=એમ્યુઝમેન્ટ ANAND=આનંદ ANJANA=અંજના ANJANI=અંજની ANKUR=અંકુર ANMOL=અનમોલ
+ANTROLI=અંત્રોલી ANUPAM=અનુપમ ANUVRAT=અણુવ્રત APARTMENT=એપાર્ટમેન્ટ APARTMENTS=એપાર્ટમેન્ટ APEX=એપેક્સ APPAREL=એપેરલ APPLE=એપલ APPROACH=એપ્રોચ ARCADE=આર્કેડ
+ARCHANA=અર્ચના ARIHANT=અરિહંત ARMY=આર્મી AROGYA=આરોગ્ય ART=આર્ટ ARVIND=અરવિંદ ARYA=આર્ય ASHANAGAR=આશાનગર ASHAPURA=આશાપુરા ASHARAM=આશ્રમ ASHIRWAD=આશીર્વાદ ASHRAM=આશ્રમ
+ASHWANI=અશ્વિની ASHWANIKUMAR=અશ્વનીકુમાર ATHWA=અઠવા ATHWAGATE=અઠવાગેટ ATOP=એટોપ AUDITORIUM=ઓડિટોરિયમ AVENUE=એવન્યુ AVSHAR=અવસર AWADH=અવધ AWAS=આવાસ AYODHYA=અયોધ્યા
+AZAD=આઝાદ AZADNAGAR=આઝાદનગર BADRINATH=બદ્રીનાથ BAGH=બાગ BAHUCHARAJI=બહુચરાજી BAHUMALI=બહુમાળી BAJAR=બજાર BAKERY=બેકરી BAL=બાળ BALAJI=બાલાજી BAMR=બમરોલી BAMROLI=બમરોલી
+BAPA=બાપા BAPASITARAM=બાપાસીતારામ BAPU=બાપુ BAPUJI=બાપુજી BARODA=બરોડા BAZAAR=બજાર BAZAR=બજાર BHAATHA=ભાઠા BHADA=ભાડા BHAG=ભાગળ BHAGAL=ભાગળ BHAGAT=ભગત
+BHAGIRATH=ભગીરથ BHAGWAN=ભગવાન BHAGWATI=ભગવતી BHAGYALAXMI=ભાગ્યલક્ષ્મી BHAGYODAYA=ભાગ્યોદય BHAIYA=ભૈયા BHAJIWALI=ભાજીવાળી BHAKTI=ભક્તિ BHARAT=ભારત BHARI=ભરી
+BHARTHANA=ભરથાણા BHARTI=ભારતી BHATAR=ભટાર BHATHA=ભાઠા BHATHENA=ભાઠેના BHATPOR=ભાટપોર BHAVAN=ભવન BHAVANI=ભવાની BHESAN=ભેંસાણ BHESHAN=ભેંસાણ BHESTAN=ભેસ્તાન
+BHIMPOR=ભીમપોર BHIMPORE=ભીમપોર BHIMRAD=ભીમરાડ BHINDI=ભીંડી BHULKA=ભૂલકાં BIKHA=ભીખા BOARD=બોર્ડ BOMBAY=બોમ્બે BOOT=બૂટ BOSE=બોઝ BOTANICAL=બોટનિકલ BOURSE=બુર્સ
+BR=બ્રિજ BRAHMAKUMARI=બ્રહ્માકુમારી BRID=બ્રિજ BRIDGE=બ્રિજ BRIEADLINER=બ્રેડલાઇનર BRT=BRTS BRTS=BRTS BUDIYA=બુડિયા BUNGALOW=બંગલો BUNGALOWS=બંગલોઝ BUNGLOW=બંગલો BUS=બસ
+BUSINESS=બિઝનેસ C.K.PITHAWA=સી.કે.પીઠાવાલા C.K.PITHAWALA=સી.કે.પીઠાવાલા CANAL=કેનાલ CANCER=કેન્સર CAROLINA=કેરોલિના CENTRAL=સેન્ટ્રલ CENTRE=સેન્ટર CHAAPRA=છાપરા CHAMBER=ચેમ્બર
+CHAMUNDA=ચામુંડા CHANDR=ચંદ્ર CHANDRA=ચંદ્ર CHANDRAMANI=ચંદ્રમણિ CHAR=ચાર CHEHAR=ચેહર CHEMICAL=કેમિકલ CHHANNU=છન્નુ CHHAPRABHATHA=છાપરાભાઠા CHIKU=ચીકુ CHIKUWADI=ચીકુવાડી
+CHILDREN=ચિલ્ડ્રન CHINAGATE=ચાઇનાગેટ CHOKADI=ચોકડી CHOKDI=ચોકડી CHOKSI=ચોક્સી CHOWK=ચોક CHOWKI=ચોકી CINEMA=સિનેમા CIRCLE=સર્કલ CITY=સિટી CIVIC=સિવિક CIVIL=સિવિલ
+CLUB=ક્લબ COLLEGE=કોલેજ COLONY=કોલોની COLOURTEX=કલરટેક્સ COM=કોમ COMMERCE=કોમર્સ COMMISSIONER=કમિશનર COMMUNITY=કોમ્યુનિટી COMPLEX=કોમ્પ્લેક્સ CONVENTION=કન્વેન્શન
+COPPERSTONE=કોપરસ્ટોન CORNER=કોર્નર CORPORATION=કોર્પોરેશન COURT=કોર્ટ CRICKET=ક્રિકેટ CROSS=ક્રોસ CROSSROADS=ક્રોસરોડ DABHOLI=ડભોલી DADA=દાદા DAIRY=ડેરી
+DAKSHESHWAR=દક્ષેશ્વર DAKSHESWAR=દક્ષેશ્વર DANA=દાણા DARGAH=દરગાહ DARSHAN=દર્શન DARWAJA=દરવાજા DARWAZA=દરવાજા DAVE=દવે DAY=ડે DAYANAND=દયાનંદ DEEP=દીપ DELAAD=દેલાડ
+DELADVA=દેલાડવા DEPARTMENT=ડિપાર્ટમેન્ટ DEPOT=ડેપો DERAASAR=દેરાસર DESAI=દેસાઈ DEVADH=દેવધ DEVASHISH=દેવાશિષ DEWADH=દેવધ DHAAM=ધામ DHAM=ધામ DHANMORA=ધનમોરા DHARA=ધારા
+DHRUV=ધ્રુવ DIAMOND=ડાયમંડ DINDAYAL=દીનદયાળ DINDOLI=ડીંડોલી DISTRIBUTION=ડિસ્ટ્રિબ્યુશન DISTRICT=ડિસ્ટ્રિક્ટ DIVA=દીવા DOCTOR=ડોક્ટર DOD=દોઢ DR=ડૉ. DUMAS=ડુમસ
+DUMBHAL=ડુંભાલ DUMMAS=ડુમસ DUNDI=દુંદી DUTCH=ડચ DWAR=દ્વાર E.SPACE=ઈ.સ્પેસ EAST=ઈસ્ટ ECOM=ઈકોમ EDEN=ઈડન EKTA=એકતા EMPIRE=એમ્પાયર ENCLAVE=એન્ક્લેવ
+ENG.COLLEGE=એન્જિનિયરિંગ_કોલેજ ENGLISH=ઇંગ્લિશ ERA=એરા ESTATE=એસ્ટેટ EXCELLENCY=એક્સેલન્સી FAATA=ફાટા FALIYA=ફળિયા FARM=ફાર્મ FARSAAN=ફરસાણ FATAKDAWADI=ફટાકડાવાડી FIRE=ફાયર
+FLAT=ફ્લેટ FLATS=ફ્લેટ્સ FLOURINE=ફ્લોરિન FLOWER=ફ્લાવર FLYOVER=ફ્લાયઓવર FOOD=ફૂડ FOR=ફોર FULPAADA=ફૂલપાડા FULPADA=ફૂલપાડા GAAM=ગામ GAAMU=ગામ GABHENI=ગભેણી
+GADHPUR=ગઢપુર GAIL=ગેઇલ GAJANAND=ગજાનંદ GAJERA=ગજેરા GALAXY=ગેલેક્સી GALI=ગલી GAM=ગામ GAM.U=ગામ GAMUP=ગામ GANDHI=ગાંધી GANDHIKUTIR=ગાંધીકુટિર GANESH=ગણેશ
+GANESHKRUPA=ગણેશકૃપા GANESHNAGAR=ગણેશનગર GANGA=ગંગા GANGESHWAR=ગંગેશ્વર GARDEN=ગાર્ડન GATE=ગેટ GATE1=ગેટ_1 GATE3=ગેટ_3 GATE4=ગેટ_4 GAUSHAALA=ગૌશાળા GAVIYAR=ગવિયર
+GAYATRI=ગાયત્રી GEM=જેમ GEMS=જેમ્સ GHANSHYAM=ઘનશ્યામ GHARDI=ઘરડી GHAYAL=ઘાયલ GHOD=ઘોડ GIRIDHARDWAR=ગિરિધરદ્વાર GIRLS=ગર્લ્સ GLOBAL=ગ્લોબલ GODADARA=ગોડાદરા
+GODADRA=ગોડાદરા GODHANI=ગોધાણી GODHPUR=ગોધપુર GOENKA=ગોએન્કા GOKULDHAM=ગોકુલધામ GOLD=ગોલ્ડ GOLDEN=ગોલ્ડન GOPAL=ગોપાલ GOPI=ગોપી GOTALAWADI=ગોતાલાવાડી GOTHAN=ગોથાણ
+GOVALAK=ગોવાલક GOVARDHAN=ગોવર્ધન GOVINDAJI=ગોવિંદાજી GREEN=ગ્રીન GROUND=ગ્રાઉન્ડ GRUH=ગૃહ GRUHAM=ગૃહમ GUJARATI=ગુજરાતી GURUKRUPA=ગુરુકૃપા GURUKUL=ગુરુકુળ
+GYANJYOT=જ્ઞાનજ્યોત GYMKHANA=જીમખાના HAGRENAD=હેગ્રેનેડ HALL=હોલ HALPATI=હળપતિ HAMZA=હમઝા HANUMAN=હનુમાન HARE=હરે HARI=હરિ HARIDARSHAN=હરિદર્શન HARMONY=હાર્મની
+HAVELI=હવેલી HEALTH=હેલ્થ HEIGHTS=હાઇટ્સ HEMAD=હેમાદ HERITAGE=હેરિટેજ HIGH=હાઈ HIJDAWAD=હીજડાવાડ HILLS=હિલ્સ HINDI=હિન્દી HIRA=હીરા HIRABAUG=હીરાબાગ HODI=હોડી
+HOJIWALA=હોજીવાલા HOME=હોમ HOMES=હોમ્સ HONEY=હની HOSPITAL=હોસ્પિટલ HOSPITAL1=હોસ્પિટલ_1 HOSPITAL2=હોસ્પિટલ_2 HOTEL=હોટેલ HOUSE=હાઉસ HOUSING=હાઉસિંગ HUB=હબ
+ICCHANATH=ઇચ્છાનાથ ICCHAPOR=ઇચ્છાપોર ILAB=આઈલેબ INCOME=ઇન્કમ INDIA=ઇન્ડિયા INDRALOK=ઇન્દ્રલોક INDUSTRIAL=ઇન્ડસ્ટ્રિયલ INDUSTRIES=ઇન્ડસ્ટ્રીઝ INFRA=ઇન્ફ્રા
+INTERNATIONAL=ઇન્ટરનેશનલ ISCON=ઇસ્કોન ISHWAR=ઈશ્વર ISKCON=ઇસ્કોન ISLAM=ઇસ્લામ J.H.AMBANI=જે.એચ.અંબાણી JAANI=જાની JAGANNATHPURI=જગન્નાથપુરી JAGDAMBA=જગદંબા
+JAGDISHCHANDRA=જગદીશચંદ્ર JAHANGIRPURA=જહાંગીરપુરા JAI=જય JAIL=જેલ JAIN=જૈન JAKATNAKA=જકાતનાકા JALARAM=જલારામ JALSA=જલસા JAMANA=જમના JAMNA=જમના JANKI=જાનકી JANTA=જનતા
+JAWAHARLAL=જવાહરલાલ JAY=જય JEWELLERY=જ્વેલરી JHANSI=ઝાંસી JIGNESHNAGAR=જીજ્ઞેશનગર JILANI=જિલાની JITESH=જીતેશ JIVKOR=જીવકોર JIVRAJ=જીવરાજ JOGANI=જોગણી JOLLY=જોલી
+JUNCTION=જંકશન JYOT=જ્યોત JYOTI=જ્યોતિ JYOTINDRA=જ્યોતીન્દ્ર KAADI=કાદી KABIR=કબીર KADARSHAH=કાદરશાહ KADODARA=કડોદરા KAILASH=કૈલાશ KAKRAPAR=કાકરાપાર KALAPI=કલાપી
+KALYAN=કલ્યાણ KAMELA=કમેલા KAMNATH=કામનાથ KAMREJ=કામરેજ KANAD=કણાદ KANAKPUR=કનકપુર KANDE=કણદે KANSANAGAR=કંસાનગર KANTARESHWAR=કંતારેશ્વર KANTHARIYA=કંથારિયા KAPADIA=કાપડિયા
+KAPODARA=કાપોદ્રા KAPODRA=કાપોદ્રા KARADVA=કરાડવા KARAMSHIRAM=કરમશીરામ KARGIL=કારગિલ KARIMABAD=કરીમાબાદ KASKIWAD=કસ્કીવાડ KAT=કતારગામ KATARGAM=કતારગામ KATHODARA=કઠોદરા
+KATHOR=કઠોર KAVI=કવિ KENDRA=કેન્દ્ર KESHAV=કેશવ KEVAL=કેવલ KHAADI=ખાડી KHADI=ખાડી KHADSAD=ખડસદ KHAJOD=ખજોદ KHARWAR=ખરવર KHARWARNAGAR=ખરવરનગર KHARWASA=ખરવાસા
+KHATODARA=ખટોદરા KHETESHWAR=ખેતેશ્વર KHODIYAR=ખોડિયાર KHODIYARNAGAR=ખોડિયારનગર KHWAJA=ખ્વાજા KI=કી KINNARY=કિન્નરી KIRAN=કિરણ KORIVAD=કોરીવાડ KOSAD=કોસાડ KOT=કોટ
+KRANTI=ક્રાંતિ KRISHNA=કૃષ્ણ KRISHNAKUNJ=કૃષ્ણકુંજ KUBERNAGAR=કુબેરનગર KUMAR=કુમાર KUMBHARIA=કુંભારિયા KUMBHARIYA=કુંભારિયા KUNJ=કુંજ KURUKSHETRA=કુરુક્ષેત્ર KUTIR=કુટિર
+KUVADA=કુવાડા KUVAWADI=કુવાવાડી LA=લા LAABHESHWAR=લાભેશ્વર LAJPORE=લાજપોર LAKE=લેક LAKSHIMIKANT=લક્ષ્મીકાંત LAKSHMI=લક્ષ્મી LAL=લાલ LALITA=લલિતા LAMBE=લંબે LANCERS=લાન્સર્સ
+LANDMARK=લેન્ડમાર્ક LANGAR=લંગર LARK=લાર્ક LASKANA=લસકાણા LAXMI=લક્ષ્મી LAXMIDHAM=લક્ષ્મીધામ LAXMINAGAR=લક્ષ્મીનગર LEPROSY=લેપ્રસી LIBRARY=લાઇબ્રેરી LIGHT=લાઇટ
+LIMBAYAT=લિંબાયત LINEAR=લિનિયર LINES=લાઇન્સ LOKMANYA=લોકમાન્ય LOOP=લૂપ LOTUS=લોટસ LT=લિ. LTD=લિ. LUTHRA=લુથરા MA=મા MAAKRUPA=માકૃપા MAAN=માન MACHHIWAD=માછીવાડ MADHAV=માધવ
+MADHUVAN=મધુવન MADINA=મદીના MADIR=મંદિર MADNI=મદની MAGDALLA=મગદલ્લા MAGOB=મગોબ MAHA=મહા MAHAD=મહાદેવ MAHADEV=મહાદેવ MAHADEVNAGAR=મહાદેવનગર MAHAL=મહેલ MAHALAXMI=મહાલક્ષ્મી
+MAHARAJ=મહારાજ MAHARANA=મહારાણા MAHARSHI=મહર્ષિ MAHATMA=મહાત્મા MAHAVIR=મહાવીર MAHILA=મહિલા MAIN=મેઇન MAIYA=મૈયા MAJURA=મજુરા MAJURAGATE=મજુરાગેટ MAKBARA=મકબરા
+MAKKAI=મક્કાઈ MAKKAIPOOL=મક્કાઈપુલ MAKKIPOL=મક્કાઈપુલ MALGAMA=માલગામા MALL=મોલ MAMTA=મમતા MAN=માન MANDAL=મંડળ MANDIR=મંદિર MANDLI=મંડળી MANGADH=માનગઢ MANGAL=મંગલ
+MANIBA=મણિબા MANOJ=મનોજ MANSAROVAR=માનસરોવર MARG=માર્ગ MARK=માર્ક MARKET=માર્કેટ MART=માર્ટ MARUTI=મારુતિ MASJID=મસ્જિદ MASTANNAGAR=મસ્તાનનગર MATA=માતા
+MATAWADI=માતાવાડી MAULANA=મૌલાના MEGNUS=મેગ્નસ MELDI=મેલડી METRO=મેટ્રો MILAAP=મિલાપ MILAN=મિલન MILLENIUM=મિલેનિયમ MINI=મિની MIRA=મીરા MISSION=મિશન MITHIKHADI=મીઠીખાડી
+MODEL=મોડેલ MOHALLA=મહોલ્લા MORA=મોરા MORABHAGAL=મોરાભાગળ MOTA=મોટા MOTI=મોટી MOTIVED=મોટીવેડ MUKHARJI=મુખર્જી MUKHER=મુખર્જી NAG=નગર NAGAR=નગર NAGARI=નગરી
+NAGESHWAR=નાગેશ્વર NAHER=નહેર NAKA=નાકા NAL=નાળ NALANDA=નાલંદા NANA=નાના NANDAALAY=નંદાલય NANDANVAN=નંદનવન NANDINI=નંદિની NANI=નાની NANPURA=નાનપુરા NARAYAN=નારાયણ
+NARMAD=નર્મદ NATHJI=નાથજી NATURE=નેચર NAVAPARA=નવાપરા NAVIN=નવીન NAVJIVAN=નવજીવન NAVSARI=નવસારી NAVYUG=નવયુગ NEHRU=નેહરુ NEMINATH=નેમિનાથ NEW=ન્યુ NI=ની NIGHT=નાઇટ
+NIKETAN=નિકેતન NILGIRI=નીલગિરિ NILKAMAL=નીલકમલ NILKANTH=નીલકંઠ NO=નં. NOORANI=નૂરાની NORTH=નોર્થ NU=નું NURSERY=નર્સરી OFFICE=ઓફિસ OFFIRA=ઓફિરા OLPAD=ઓલપાડ OM=ઓમ
+OXFORD=ઓક્સફર્ડ PAL=પાલ PALACE=પેલેસ PALANPUR=પાલનપુર PALIWAL=પાલીવાલ PALM=પામ PALSANA=પલસાણા PANAS=પનાસ PANCHAYAT=પંચાયત PANCHMUKHI=પંચમુખી PANCHSHEEL=પંચશીલ
+PANCHTATVA=પંચતત્ત્વ PANCHVATI=પંચવટી PANDESARA=પાંડેસરા PANDEY=પાંડે PANDIT=પંડિત PANDOL=પંડોળ PANDYA=પંડ્યા PANJARA=પાંજરા PARAM=પરમ PARCEL=પાર્સલ PARDI=પારડી
+PARIN=પરીન PARK=પાર્ક PARLE=પારલે PARSIWAD=પારસીવાડ PARTY=પાર્ટી PARVAT=પર્વત PASODARA=પાસોદરા PATEL=પટેલ PATELNAGAR=પટેલનગર PATIYA=પાટિયા PATRAKAR=પત્રકાર
+PERFORMING=પરફોર્મિંગ PETROL=પેટ્રોલ PETROLEUM=પેટ્રોલિયમ PIPARDIWALA=પીપરડીવાલા PIPLOD=પીપલોદ PISAD=પીસાદ PITHAWALA=પીઠાવાલા PIYUSH=પિયુષ PLANETS=પ્લેનેટ્સ PLATINUM=પ્લેટિનમ
+PLOT=પ્લોટ POINT=પોઇન્ટ POL=પોળ POLCE=પોલીસ POLICE=પોલીસ POLYTECHNIC=પોલિટેકનિક POOL=પૂલ PORT=પોર્ટ POST=પોસ્ટ POWER=પાવર PRAGATI=પ્રગતિ PRAJAPITA=પ્રજાપિતા
+PRAKRUTI=પ્રકૃતિ PRAMUKH=પ્રમુખ PRANAM=પ્રણામ PRATAP=પ્રતાપ PRATHMIK=પ્રાથમિક PRAYOSHA=પ્રયોશા PREM=પ્રેમ PREMANAND=પ્રેમાનંદ PRIMARY=પ્રાઇમરી PRIME=પ્રાઇમ PRINTS=પ્રિન્ટ્સ
+PRISTAGE=પ્રિસ્ટેજ PRIYANKA=પ્રિયંકા PUBLIC=પબ્લિક PUJAN=પૂજન PUJYA=પૂજ્ય PUMP=પંપ PUMPING=પમ્પિંગ PUNA=પુણા PUNAGAM=પુણાગામ PURUSHOTTAM=પુરુષોત્તમ QUARTERS=ક્વાર્ટર્સ
+RACHANA=રચના RADADYA=રાદડિયા RADHE=રાધે RADHIKA=રાધિકા RAGHUVIR=રઘુવીર RAHULRAJ=રાહુલરાજ RAILWAY=રેલવે RAJ=રાજ RAM=રામ RAMESHWAR=રામેશ્વર RAMMADHI=રામમઢી RAMNAGAR=રામનગર
+RAMPURA=રામપુરા RAMVATIKA=રામવાટિકા RANDER=રાંદેર RANGEELA=રંગીલા RANGOLI=રંગોળી RANI=રાણી RASHMI=રશ્મિ RASTA=રસ્તા RATNA=રત્ન RAVISHANKAR=રવિશંકર RD=રોડ RENUKA=રેણુકા
+RESHMA=રેશમા RESIDEN=રેસિડેન્સી RESIDENCY=રેસિડેન્સી RESORT=રિસોર્ટ RING=રિંગ RINGROAD=રિંગરોડ RIVANTA=રિવાન્ટા RIVER=રિવર RLY=રેલવે ROAD=રોડ ROW=રો ROYAL=રોયલ
+RUKSHMANI=રુક્ષ્મણી RUNDHNATH=રૂંઢનાથ RUPALI=રૂપાલી RUSTAMPURA=રુસ્તમપુરા RUSTOM=રુસ્તમ SABAR=સાબર SACHIN=સચિન SADAN=સદન SAFAL=સફલ SAFIL=સાફિલ SAGAR=સાગર SAGWADI=સાગવાડી
+SAHAJANAND=સહજાનંદ SAHARA=સહારા SAHJANAND=સહજાનંદ SAHYOG=સહયોગ SAI=સાઈ SAINATH=સાઈનાથ SAITIRTH=સાઈતીર્થ SAIYEDPURA=સૈયદપુરા SAMAJ=સમાજ SAMARPAN=સમર્પણ SAMATA=સમતા
+SAMDRASTI=સમદૃષ્ટિ SAMRAT=સમ્રાટ SANDYA=સંધ્યા SANGEET=સંગીત SANGINI=સંગિની SANIYA=સણિયા SANJAY=સંજય SANJEEVKUMAR=સંજીવકુમાર SANJIVANI=સંજીવની SANKALP=સંકલ્પ SANKUL=સંકુલ
+SANSK=સંસ્કૃતિ SANSKAR=સંસ્કાર SANSKRUT=સંસ્કૃત SANSKRUTI=સંસ્કૃતિ SANSTHA=સંસ્થા SANT=સંત SANTOSH=સંતોષ SANTRO=સેન્ટ્રો SARASWATI=સરસ્વતી SARDAR=સરદાર SARGAM=સરગમ
+SARITA=સરિતા SARJAN=સર્જન SARKARI=સરકારી SAROLI=સારોલી SAROVAR=સરોવર SARSANA=સરસાણા SARTHANA=સરથાણા SARVODAY=સર્વોદય SASHANK=શશાંક SATVA=સત્ત્વ SATYA=સત્ય SATYAM=સત્યમ
+SAURABH=સૌરભ SAURASHTRA=સૌરાષ્ટ્ર SAVANI=સવાણી SAVARKAR=સાવરકર SAVJIKORAT=સવજીકોરાટ SAYAN=સાયણ SCHOOL=સ્કૂલ SCIENCE=સાયન્સ SECOND=સેકન્ડ SEGVACHHAMA=સેગવાછામા SEVEN=સેવન
+SEVENTH=સેવન્થ SHAALA=શાળા SHAARDA=શારદા SHAHI=શાહી SHAHJANAND=સહજાનંદ SHAKTI=શક્તિ SHALA=શાળા SHALIDHADRA=શાલીભદ્ર SHAMALDHAM=શામળધામ SHAMLA=શામળા SHANKESHWAR=શંખેશ્વર
+SHANTANU=શાંતનુ SHANTI=શાંતિ SHANTVAN=શાંતવન SHARDA=શારદા SHAYONA=શાયોના SHEKHAR=શેખર SHEKHPUR=શેખપુર SHIPYARD=શિપયાર્ડ SHIV=શિવ SHIVAJI=શિવાજી SHIVALIK=શિવાલિક
+SHIVDARSHAN=શિવદર્શન SHOPPING=શોપિંગ SHREE=શ્રી SHREEJI=શ્રીજી SHREENATH=શ્રીનાથ SHREENATHAJI=શ્રીનાથજી SHRI=શ્રી SHRIMAD=શ્રીમદ SHRUNGAR=શૃંગાર SHRUSTI=સૃષ્ટિ SHUKAN=શુકન
+SHYAM=શ્યામ SHYAMAPRASAD=શ્યામાપ્રસાદ SHYAMDHAM=શ્યામધામ SHYAMJIKRISHNA=શ્યામજીકૃષ્ણ SICKON=સિકોન SIDDHARTH=સિદ્ધાર્થ SIDDHI=સિદ્ધિ SIDDIQUI=સિદ્દીકી SILICON=સિલિકોન
+SILVER=સિલ્વર SILVERSTONE=સિલ્વરસ્ટોન SIMADA=સીમાડા SINGANPORE=સિંગણપોર SINGH=સિંહ SITA=સીતા SITANAGAR=સીતાનગર SITARAM=સીતારામ SKIES=સ્કાઇઝ SKY=સ્કાય SMASHAN=સ્મશાન
+SMIMER=સ્મીમેર SMRUTI=સ્મૃતિ SNEH=સ્નેહ SOC=સોસાયટી SOCIAL=સોશિયલ SOCIETY=સોસાયટી SOHAM=સોહમ SOIETY=સોસાયટી SOMESHWAR=સોમેશ્વર SOMESHWARA=સોમેશ્વરા SOMNATH=સોમનાથ
+SOSYO=સોસ્યો SOUTH=સાઉથ SPIPA=સ્પીપા SPOR=સ્પોર્ટ્સ SPORT=સ્પોર્ટ્સ SPORTS=સ્પોર્ટ્સ SQUARE=સ્ક્વેર SREEPAL=શ્રીપાલ SRI=શ્રી SRIDHAR=શ્રીધર SRUSTI=સૃષ્ટિ ST=સેન્ટ
+ST.XAVIERS=સેન્ટ_ઝેવિયર્સ ST.XAVIER=સેન્ટ_ઝેવિયર STAFF=સ્ટાફ STAR=સ્ટાર STATION=સ્ટેશન STONE=સ્ટોન STOP=સ્ટોપ STUDIES=સ્ટડીઝ STUTI=સ્તુતિ SUB=સબ SUBHASH=સુભાષ SUDA=સુડા SUDAMA=સુદામા SUKH=સુખ
+SUKHI=સુખી SULTANABAD=સુલતાનાબાદ SUMAN=સુમન SUMUL=સુમુલ SUNDAR=સુંદર SUNDARVAN=સુંદરવન SUNRISE=સનરાઇઝ SURAJ=સૂરજ SURAT=સુરત SURATI=સુરતી SURYA=સૂર્ય SUSHRUT=સુશ્રુત
+SWAGAT=સ્વાગત SWAMI=સ્વામી SWAMINARAY=સ્વામિનારાયણ SWAMINARAYAN=સ્વામિનારાયણ SWAMY=સ્વામી SWAPNA=સ્વપ્ન SWARAJ=સ્વરાજ SWAYAM=સ્વયમ SWEET=સ્વીટ SWIMMING=સ્વિમિંગ
+SYMGA=સિમ્ગા TADWADI=તાડવાડી TAKSHASHILA=તક્ષશિલા TALAAV=તળાવ TALAV=તળાવ TAPASH=તાપસ TAPI=તાપી TAPOVAN=તપોવન TAX=ટેક્સ TEKARI=ટેકરી TEKRAWALA=ટેકરાવાળા TEMPLE=ટેમ્પલ
+TENAMENT=ટેનામેન્ટ TER=ટર્મિનલ TERMINAL=ટર્મિનલ TEX=ટેક્સ TEXTILE=ટેક્સટાઇલ THAKKAR=ઠક્કર THAKORDWAR=ઠાકોરદ્વાર THEATRE=થિયેટર THOMAS=થોમસ TO=થી TOWER=ટાવર TOWN=ટાઉન
+TOWNSHIP=ટાઉનશિપ TRAN=ત્રણ TRIBHUVAN=ત્રિભુવન TRILOK=ત્રિલોક TRIMURTI=ત્રિમૂર્તિ TRINITY=ટ્રિનિટી TRUST=ટ્રસ્ટ TULSHIDHAM=તુલસીધામ UDHANA=ઉધના UDHNA=ઉધના UDHYOG=ઉદ્યોગ
+UGAT=ઉગત UJWALESHWAR=ઉજ્જવલેશ્વર UMA=ઉમા UMABHAVAN=ઉમાભવન UMIYA=ઉમિયા UMRA=ઉમરા UNIQUE=યુનિક UNIVERSITY=યુનિવર્સિટી UNN=ઉન URJA=ઊર્જા UTRAN=ઉત્રાણ VAADINATH=વાડીનાથ
+VADAN=વદન VADLA=વડલા VADOD=વડોદ VAGESHWARI=વાઘેશ્વરી VAIBHAV=વૈભવ VAISHNODEVI=વૈષ્ણોદેવી VALAK=વાલક VALLABHACHARYA=વલ્લભાચાર્ય VALLEY=વેલી VAN=વન VANITA=વનિતા
+VANMALI=વનમાળી VANTA=વાંટા VARACHA=વરાછા VARACHHA=વરાછા VARELI=વરેલી VARI=વારી VARIAV=વરિયાવ VARIGRUH=વારિગૃહ VARIYAV=વરિયાવ VASANT=વસંત VASTUGRAM=વાસ્તુગ્રામ VASU=વાસુ
+VASVAARI=વાસવારી VASVARI=વાસવારી VATIKA=વાટિકા VATSALYA=વાત્સલ્ય VED=વેડ VEDCHHA=વેડછા VEDVYAS=વેદવ્યાસ VEER=વીર VEGETABLE=વેજિટેબલ VELANJA=વેલંજા VENUS=વિનસ VERMA=વર્મા
+VERONA=વેરોના VESU=વેસુ VIA=વાયા VICHAR=વિચાર VICTORIA=વિક્ટોરિયા VIDHATA=વિધાતા VIDHI=વિધિ VIDHYA=વિદ્યા VIDHYABHAVAN=વિદ્યાભવન VIDHYAKUNJ=વિદ્યાકુંજ VIDHYALAY=વિદ્યાલય
+VIDHYALAYA=વિદ્યાલય VIDYA=વિદ્યા VIDYALAY=વિદ્યાલય VIEW=વ્યુ VIHAR=વિહાર VILLA=વિલા VINAYAK=વિનાયક VINDESHWAR=વિંધેશ્વર VIRPUR=વીરપુર VISHAL=વિશાલ VISHNU=વિષ્ણુ
+VISHRAM=વિશ્રામ VISHWAKARMA=વિશ્વકર્મા VITRAG=વીતરાગ VIVEKANAND=વિવેકાનંદ VRAJ=વ્રજ VRUKSHLAXMI=વૃક્ષલક્ષ્મી VRUNDAVAN=વૃંદાવન WADI=વાડી WARD=વોર્ડ WARE=વેર
+WAREHOUSE=વેરહાઉસ WATER=વોટર WAY=વે WEAL=વીલ WES=વેસ્ટ WEST=વેસ્ટ WESTERN=વેસ્ટર્ન WORKS=વર્ક્સ WORKSHOP=વર્કશોપ YODI=યોગી YOG=યોગ YOGESHWAR=યોગેશ્વર YOGI=યોગી ZONE=ઝોન
+D.G.V.C.L=ડી.જી.વી.સી.એલ. DGVCL=ડી.જી.વી.સી.એલ. 209E=209E

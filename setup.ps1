@@ -229,10 +229,12 @@ try {
             [void](Get-Value 'postgres' "create database ""$db"" encoding 'UTF8' template template0")
             $created = $true
         }
-        # Same order as README.md: tables, seed, functions, then the official data. 02-04 are not for new databases.
+        # Same order as README.md: tables, seed, columns the functions need, functions, then the official data.
+        # 02 to 04 are not for new databases. New numbered scripts are picked up by themselves.
         $first = 'fn_minutes_to_hhmm.sql', 'journey_leg.sql'
         $functions = Get-ChildItem $scripts -Filter *.sql | Where-Object { $_.Name -notmatch '^\d' -and $_.Name -notin $first } | Sort-Object Name | ForEach-Object { $_.Name }
-        $order = @('00_create_tables.sql', '01_seed.sql') + $first + $functions + @('05_sitilink_routes.sql', '06_fare_rules_2023.sql', '07_stop_location_source.sql', '08_osm_stop_locations.sql')
+        $data = Get-ChildItem $scripts -Filter *.sql | Where-Object { $_.Name -match '^(\d\d)_' -and [int]$Matches[1] -ge 5 } | Sort-Object Name | ForEach-Object { $_.Name }
+        $order = @('00_create_tables.sql', '01_seed.sql') + $first + $functions + $data
         Say "Loading $($order.Count) scripts..."
         foreach ($f in $order) {
             $out = Invoke-Psql $db @('-f', (Join-Path $scripts $f))

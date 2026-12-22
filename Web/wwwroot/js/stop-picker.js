@@ -36,7 +36,7 @@ const StopPicker = (() => {
 
         function choose(stop) {
             selected = { id: stop.id, name: stop.name };
-            input.value = stop.name;
+            input.value = I18n.name(stop.name);
             input.dataset.stopId = stop.id;
             close();
             input.dispatchEvent(new CustomEvent("stopselected", { detail: selected, bubbles: true }));
@@ -56,7 +56,6 @@ const StopPicker = (() => {
             results.forEach((stop, i) => {
                 const li = h("li", { id: `${listId}-${i}`, role: "option", "aria-selected": "false" },
                     h("span", { class: "picker-name" }, stop.name),
-                    stop.name_gu ? h("span", { class: "picker-gu", lang: "gu" }, stop.name_gu) : null,
                     h("span", { class: "picker-modes" }, (stop.modes || []).join(" \u00B7 ")));
                 li.addEventListener("mousedown", event => { event.preventDefault(); choose(stop); });
                 list.appendChild(li);
@@ -109,7 +108,7 @@ const StopPicker = (() => {
                 const query = input.value.trim();
                 if (query.length < 2) return null;
                 const data = await SgApi.get("stop/search", { q: query, limit: 8 });
-                const exact = (data || []).find(s => s.name.toLowerCase() === query.toLowerCase() || s.name_gu === query);
+                const exact = (data || []).find(s => s.name.toLowerCase() === query.toLowerCase() || s.name_gu === query || s.name_hi === query);
                 const pick = exact || ((data || []).length === 1 ? data[0] : null);
                 if (pick) choose(pick);
                 return pick ? selected : null;
