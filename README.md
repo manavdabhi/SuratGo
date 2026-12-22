@@ -27,6 +27,19 @@ Infrastructure  TransportModeRepository.cs
 Core Domain/TransportMode.cs, Request/TransportModeRequest.cs, Response/TransportModeResponse.cs
 ```
 
+## Quick start (new computer, one click)
+
+1. On GitHub: **Code → Download ZIP**, then right-click the ZIP → **Extract All**. (Or `git clone` it.)
+2. Double-click **`setup.bat`**. If Windows shows a blue warning, choose **More info → Run anyway**.
+
+It installs what is missing (.NET 8 SDK, PostgreSQL 17 with pgAdmin 4), creates the `SuratGo` database with all routes,
+stops and fares, asks for your admin login, and opens the site. Needs Windows 10 or 11 and internet. It can be run again safely:
+it skips what is done and never deletes or overwrites an existing database.
+
+**Every day after that:** double-click **`run.bat`**. To stop, close the "SuratGo API" and "SuratGo Web" windows on the taskbar.
+
+The steps below do the same by hand.
+
 ## First-time setup
 
 ### 1. Create the database (pgAdmin 4)
