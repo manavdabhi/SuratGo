@@ -7,6 +7,11 @@
         <h4 class="mb-1">Route Stops</h4>
         <p class="m-0 text-secondary">The stops of a route in order. Km and minutes are counted from the first stop.</p>
     </div>
+    <div class="page-title-right d-flex align-items-center gap-2">
+        <button type="button" class="btn btn-light text-nowrap" data-import="route-stop">
+            <i class="fi fi-rr-file-upload me-2"></i>Import File
+        </button>
+    </div>
 </div>
 
 <div class="card">
@@ -61,6 +66,9 @@
     </div>
 </div>
 
+<partial name="_Import" />
+
 @section Scripts {
+    <script src="~/js/import.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/route-stop/route-stop.js?@ViewData["jsVersion"]"></script>
 }

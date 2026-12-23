@@ -96,7 +96,7 @@ namespace Infrastructure
         /// </summary>
         public async Task ReplaceStops(Route route, RouteStopsRequest request, string modifiedBy)
         {
-            await using var transaction = await dbContext.Database.BeginTransactionAsync();
+            await using var transaction = await BeginTransaction();
 
             dbContext.RouteStops.RemoveRange(dbContext.RouteStops.Where(x => x.Route_id == route.Id && x.Direction == request.Direction));
             await dbContext.SaveChangesAsync();
@@ -137,7 +137,7 @@ namespace Infrastructure
                 await dbContext.StopModes.AddAsync(new StopMode { Stop_id = stopId, Transport_mode_id = route.Transport_mode_id });
 
             await dbContext.SaveChangesAsync();
-            await transaction.CommitAsync();
+            if (transaction != null) await transaction.CommitAsync();
         }
 
         #endregion Admin

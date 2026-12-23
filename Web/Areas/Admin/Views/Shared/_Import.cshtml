@@ -1,0 +1,58 @@
+<!-- Add many records from a CSV or Excel file. Opened by any button with data-import="type" (js/import.js). -->
+<div class="modal fade" id="importModal" tabindex="-1" aria-labelledby="importTitle" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="importTitle">Import</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div id="importChoose">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                        <p class="m-0">Put these headings in the first row, then one record in each row below.</p>
+                        <button type="button" class="btn btn-light btn-sm" id="importTemplate"><i class="fi fi-rr-download me-1"></i>Download blank file</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle imp-columns">
+                            <thead><tr class="bg-light"><th>Heading</th><th>Needed</th><th>What to write</th><th>Example</th></tr></thead>
+                            <tbody id="importColumns"></tbody>
+                        </table>
+                    </div>
+                    <p class="text-secondary small mb-3" id="importNote"></p>
+                    <label class="imp-drop" id="importDrop" for="importFile">
+                        <i class="fi fi-rr-file-upload" aria-hidden="true"></i>
+                        <strong>Choose a CSV or Excel file</strong>
+                        <span>or drop it here. Up to 5000 rows and 5 MB.</span>
+                    </label>
+                    <input type="file" class="visually-hidden" id="importFile" accept=".csv,.xlsx,.xls" />
+                </div>
+
+                <div id="importResult" hidden>
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                        <strong id="importFileName" class="me-2"></strong>
+                        <span class="badge bg-success-subtle text-success fs-6" id="importAdded"></span>
+                        <span class="badge bg-primary-subtle text-primary fs-6" id="importUpdated"></span>
+                        <span class="badge bg-secondary-subtle text-secondary fs-6" id="importSkipped"></span>
+                        <span class="badge bg-danger-subtle text-danger fs-6" id="importErrors"></span>
+                    </div>
+                    <div class="form-check mb-2" id="importUpdateBox">
+                        <input class="form-check-input" type="checkbox" id="importUpdate">
+                        <label class="form-check-label" for="importUpdate">Also change records that already exist</label>
+                    </div>
+                    <p class="mb-2" id="importMessage" role="status"></p>
+                    <div class="table-responsive imp-rows">
+                        <table class="table table-sm align-middle">
+                            <thead id="importHead"></thead>
+                            <tbody id="importRows"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-light me-auto" id="importAgain" hidden>Choose another file</button>
+                <button type="button" class="btn btn-light" data-bs-dismiss="modal" id="importClose">Cancel</button>
+                <button type="button" class="btn btn-primary" id="importSave" hidden></button>
+            </div>
+        </div>
+    </div>
+</div>

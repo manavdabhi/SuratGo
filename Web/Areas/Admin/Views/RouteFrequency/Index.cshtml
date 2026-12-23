@@ -11,6 +11,9 @@
         <div style="min-width:280px">
             <select class="form-select select2" id="rfRouteFilter" aria-label="Route"></select>
         </div>
+        <button type="button" class="btn btn-light text-nowrap" data-import="timetable">
+            <i class="fi fi-rr-file-upload me-2"></i>Import File
+        </button>
         <button type="button" class="btn btn-primary text-nowrap" onclick="RouteFrequencyCreateModule.openModal()">
             <i class="fi fi-rr-plus-small me-2"></i>Add Row
         </button>
@@ -38,8 +41,10 @@
 </div>
 
 <partial name="_Create" />
+<partial name="_Import" />
 
 @section Scripts {
+    <script src="~/js/import.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/route-frequency/route-frequency.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/route-frequency/route-frequency-create.js?@ViewData["jsVersion"]"></script>
 }

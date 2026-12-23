@@ -67,3 +67,16 @@
 .tmap-ctl button { width: 40px; height: 40px; border: 0; border-bottom: 1px solid #e3e8f2; background: #fff; font-size: 20px; line-height: 1; }
 .tmap-ctl button:last-child { border-bottom: 0; }
 .tmap-ctl button:hover { background: #eaf2fd; }
+
+/* Import File popup */
+.imp-drop {
+    display: grid; justify-items: center; gap: 4px; padding: 26px; margin: 0;
+    border: 2px dashed #b9c4d8; border-radius: 12px; background: #f7f9fd; cursor: pointer; text-align: center;
+}
+.imp-drop i { font-size: 26px; color: var(--sg-accent); }
+.imp-drop span { color: #5b6785; font-size: 14px; }
+.imp-drop:hover, .imp-drop.is-over, #importChoose:focus-within .imp-drop { border-color: var(--sg-accent); background: #eaf2fd; }
+.imp-rows { max-height: 46vh; overflow: auto; }
+.imp-rows thead th { position: sticky; top: 0; background: #f1f4f9; white-space: nowrap; z-index: 1; }
+.imp-status { min-width: 210px; }
+.imp-cell { max-width: 260px; overflow-wrap: anywhere; }

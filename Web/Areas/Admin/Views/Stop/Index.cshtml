@@ -13,6 +13,9 @@
             <option value="true">Active only</option>
             <option value="false">Inactive only</option>
         </select>
+        <button type="button" class="btn btn-light text-nowrap" data-import="stop">
+            <i class="fi fi-rr-file-upload me-2"></i>Import File
+        </button>
         <button type="button" class="btn btn-primary text-nowrap" onclick="StopCreateModule.openStopModal()">
             <i class="fi fi-rr-plus-small me-2"></i>Add Stop
         </button>
@@ -41,8 +44,10 @@
 </div>
 
 <partial name="_Create" />
+<partial name="_Import" />
 
 @section Scripts {
+    <script src="~/js/import.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/stop/stop.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/stop/stop-create.js?@ViewData["jsVersion"]"></script>
 }

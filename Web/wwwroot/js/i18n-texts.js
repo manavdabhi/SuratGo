@@ -179,6 +179,7 @@ const SG_TEXTS = {
     "From here": ["અહીંથી", "यहां से"], "To here": ["અહીં સુધી", "यहां तक"],
 
     // Login and register
+    "Show password": ["પાસવર્ડ બતાવો", "पासवर्ड दिखाएं"], "Hide password": ["પાસવર્ડ છુપાવો", "पासवर्ड छिपाएं"],
     "Register": ["નોંધણી કરો", "रजिस्टर करें"], "Email": ["ઈમેલ", "ईमेल"], "Password": ["પાસવર્ડ", "पासवर्ड"], "Phone": ["ફોન", "फोन"], "Full name": ["પૂરું નામ", "पूरा नाम"], "Confirm password": ["પાસવર્ડ ફરી લખો", "पासवर्ड दोबारा लिखें"],
     "Save favourite stops and routes, and send feedback.": ["મનપસંદ સ્ટોપ અને રૂટ સાચવો, અને પ્રતિભાવ મોકલો.", "पसंदीदा स्टॉप और रूट सहेजें, और सुझाव भेजें."],
     "New to SuratGo?": ["SuratGo પર નવા છો?", "SuratGo पर नए हैं?"], "Create an account": ["ખાતું બનાવો", "खाता बनाएं"], "Already registered?": ["પહેલેથી નોંધણી કરી છે?", "पहले से रजिस्टर हैं?"],

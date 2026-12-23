@@ -286,7 +286,7 @@ namespace Api.Controllers
         }
 
         /// <summary>Rules for a stop list. Returns an error message, or null when it is fine.</summary>
-        private static string? ValidateStops(List<RouteStopItem> stops)
+        internal static string? ValidateStops(List<RouteStopItem> stops)
         {
             if (stops.Count == 1) return "A route needs at least 2 stops (or none, to clear the list).";
 
@@ -304,7 +304,7 @@ namespace Api.Controllers
             return null;
         }
 
-        private static void Clean(Route route)
+        internal static void Clean(Route route)
         {
             route.Route_number = route.Route_number.Trim().ToUpperInvariant();
             route.Name = string.IsNullOrWhiteSpace(route.Name) ? null : route.Name.Trim();

@@ -46,22 +46,22 @@ namespace Infrastructure
         /// <summary>Adds the stop and its modes in one transaction.</summary>
         public async Task<int> Insert(Stop stop, IEnumerable<short> modeIds)
         {
-            await using var transaction = await dbContext.Database.BeginTransactionAsync();
+            await using var transaction = await BeginTransaction();
             await dbContext.Stops.AddAsync(stop);
             int result = await dbContext.SaveChangesAsync();
             await ReplaceModes(stop.Id, modeIds);
-            await transaction.CommitAsync();
+            if (transaction != null) await transaction.CommitAsync();
             return result;
         }
 
         /// <summary>Updates the stop and replaces its modes in one transaction.</summary>
         public async Task<int> Update(Stop stop, IEnumerable<short> modeIds)
         {
-            await using var transaction = await dbContext.Database.BeginTransactionAsync();
+            await using var transaction = await BeginTransaction();
             dbContext.Stops.Update(stop);
             int result = await dbContext.SaveChangesAsync();
             await ReplaceModes(stop.Id, modeIds);
-            await transaction.CommitAsync();
+            if (transaction != null) await transaction.CommitAsync();
             return result;
         }
 

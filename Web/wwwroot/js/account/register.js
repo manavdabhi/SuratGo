@@ -36,7 +36,7 @@ const RegisterModule = (() => {
                 confirmPassword: { required: "Please confirm Password", equalTo: "Passwords do not match" }
             },
             errorPlacement: function (error, element) {
-                error.addClass("text-danger small").insertAfter(element);
+                error.addClass("text-danger small").insertAfter(element.closest(".password-field").length ? element.closest(".password-field") : element);
             }
         });
     }

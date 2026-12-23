@@ -34,7 +34,7 @@ const LoginModule = (() => {
                 password: { required: "Please enter Password" }
             },
             errorPlacement: function (error, element) {
-                error.addClass("text-danger small").insertAfter(element);
+                error.addClass("text-danger small").insertAfter(element.closest(".password-field").length ? element.closest(".password-field") : element);
             }
         });
     }
@@ -64,7 +64,7 @@ const LoginModule = (() => {
     /** Back to the page that asked for login (same site only), else Admin panel / home. */
     function redirectAfterLogin() {
         const returnUrl = new URLSearchParams(window.location.search).get("returnUrl");
-        const isLocal = returnUrl && returnUrl.startsWith("/") && !returnUrl.startsWith("//");
+        const isLocal = returnUrl && returnUrl.startsWith("/") && !/^\/[\/\\]/.test(returnUrl);
 
         if (isLocal) window.location.href = returnUrl;
         else window.location.href = AuthModule.isAdmin() ? "/admin/dashboard" : "/";

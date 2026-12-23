@@ -149,6 +149,20 @@ timed from when the one before it arrives.
 | Transit Map | `/admin/transitmap` | `js/transit-map/transit-map.js` | `map/transit`, `map/transit/history` |
 | Notices | `/admin/notice` | `js/notice/*` | `notice` |
 
+### Import File (CSV / Excel)
+
+Transport Mode, Stops, Routes, Route Stops, Timetable, Fares and Notices have an **Import File** button for `.csv`, `.xlsx` and `.xls`
+(first row = headings, up to 5000 rows and 5 MB). The popup lists the headings and gives a blank file.
+
+- The file is checked first and shown row by row; nothing is saved until **Import** is pressed. Rows with a problem are left out.
+- Records that already exist are skipped, unless "Also change records that already exist" is ticked. Then filled cells replace the old values and empty cells change nothing.
+- In Route Stops, all rows of one route and direction are one list: it is saved whole or not at all, and replaces the old list when that box is ticked.
+- Dates are day first (25-12-2026). Files with Gujarati or Hindi must be saved as Excel or "CSV UTF-8"; plain CSV loses the letters.
+- To add new routes with files: Stops, then Routes, then Route Stops, then Timetable.
+
+Code: `js/import.js` + `Views/Shared/_Import.cshtml`, `ImportController`, and `API/Provider/ImportService.cs` (columns and rules; files are read by `ImportFile.cs` with the ExcelDataReader package).
+A check runs the real import in a transaction and undoes it, so the preview is what saving does.
+
 Order for a new route: stops → route → route stops (both directions, km and minutes from the first stop) → timetable → check fare slabs.
 Saving a route's stops also sets its start stop, end stop and length, and ticks the route's mode on each stop.
 Public endpoints (`stop/search`, `route/list`, `fare/rules`, `notice/active`, ...) stay `[AllowAnonymous]`; everything else in those controllers needs the Admin role.

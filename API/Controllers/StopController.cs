@@ -275,7 +275,7 @@ namespace Api.Controllers
             }
         }
 
-        private static void Clean(Stop stop)
+        internal static void Clean(Stop stop)
         {
             stop.Name = stop.Name.Trim();
             stop.Name_gu = string.IsNullOrWhiteSpace(stop.Name_gu) ? null : stop.Name_gu.Trim();

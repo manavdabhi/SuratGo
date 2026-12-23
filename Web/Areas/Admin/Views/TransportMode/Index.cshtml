@@ -10,6 +10,9 @@
                 <p class="m-0 text-secondary">Types of public transport, such as City Bus and BRTS</p>
             </div>
             <div class="page-title-right d-flex align-items-center gap-2">
+                <button type="button" class="btn btn-light text-nowrap" data-import="transport-mode">
+                    <i class="fi fi-rr-file-upload me-2"></i>Import File
+                </button>
                 <button type="button" class="btn btn-primary" onclick="TransportModeCreateModule.openTransportModeModal()">
                     <i class="fi fi-rr-plus-small me-2"></i>Add Transport Mode
                 </button>
@@ -40,8 +43,10 @@
 </div>
 
 <partial name="_Create" />
+<partial name="_Import" />
 
 @section Scripts {
+    <script src="~/js/import.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/transport-mode/transport-mode.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/transport-mode/transport-mode-create.js?@ViewData["jsVersion"]"></script>
 }

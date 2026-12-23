@@ -939,6 +939,21 @@ select.form-control { appearance: auto; }
 .form-group span.text-danger, .form-group .error:not(input) { display: block; margin-top: 6px; font-size: 13px; color: var(--danger); }
 input.error { border-color: var(--danger); }
 
+/* Show / hide password. Edge's own eye is hidden: it disappears once the box loses focus. */
+.password-field { position: relative; }
+.password-field .form-control { padding-right: 52px; }
+.password-field input::-ms-reveal, .password-field input::-ms-clear { display: none; }
+.password-eye {
+    position: absolute; top: 0; right: 0; bottom: 0; width: 48px;
+    display: grid; place-items: center;
+    border: 0; border-radius: 10px; background: none; color: var(--muted); cursor: pointer;
+}
+.password-eye:hover { color: var(--navy-text); }
+.password-eye:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
+.password-eye svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.password-eye .slash { display: none; }
+.password-eye[aria-pressed="true"] .slash { display: block; }
+
 .btn-block { width: 100%; justify-content: center; }
 .auth-foot { margin: 20px 0 0; text-align: center; font-size: 15px; color: var(--muted); }
 .auth-foot a { color: var(--blue-link); font-weight: 600; text-decoration: none; }

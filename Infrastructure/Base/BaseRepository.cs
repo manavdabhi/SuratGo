@@ -1,4 +1,5 @@
 using Dapper;
+using Microsoft.EntityFrameworkCore.Storage;
 using Npgsql;
 using System.Text.Json.Nodes;
 
@@ -18,6 +19,10 @@ namespace Infrastructure.Base
             this.dbContext = dbContext;
             connection = dbContext.Connection;
         }
+
+        /// <summary>Starts a transaction, or returns null when the caller (an import) already has one open.</summary>
+        protected async Task<IDbContextTransaction?> BeginTransaction() =>
+            dbContext.Database.CurrentTransaction == null ? await dbContext.Database.BeginTransactionAsync() : null;
 
         public void Dispose() { GC.SuppressFinalize(this); }
 

@@ -7,7 +7,10 @@
         <h4 class="mb-1">Fares</h4>
         <p class="m-0 text-secondary">Fare slabs by distance. To change fares from a date, give the old slabs an end date and add new ones.</p>
     </div>
-    <div class="page-title-right">
+    <div class="page-title-right d-flex align-items-center gap-2">
+        <button type="button" class="btn btn-light text-nowrap" data-import="fare">
+            <i class="fi fi-rr-file-upload me-2"></i>Import File
+        </button>
         <button type="button" class="btn btn-primary text-nowrap" onclick="FareRuleCreateModule.openModal()">
             <i class="fi fi-rr-plus-small me-2"></i>Add Fare Slab
         </button>
@@ -36,8 +39,10 @@
 </div>
 
 <partial name="_Create" />
+<partial name="_Import" />
 
 @section Scripts {
+    <script src="~/js/import.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/fare-rule/fare-rule.js?@ViewData["jsVersion"]"></script>
     <script src="~/js/fare-rule/fare-rule-create.js?@ViewData["jsVersion"]"></script>
 }
