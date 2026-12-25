@@ -14,6 +14,8 @@
 
 </div>
 
+![SuratGo homepage with journey search, route tools and language controls](docs/images/home.png)
+
 ---
 
 SuratGo is a transit information web application for Surat: search journeys, browse routes and stops, explore a transit map and manage the underlying data through an admin panel.
@@ -236,4 +238,4 @@ For naming conventions, schema changes, imports, map editing and translation mai
 
 There is currently **no repository-level license file**. Check permission before reuse or redistribution, and preserve the terms and attribution of included third-party data and libraries.
 
-Built by [Manav Dabhi](https://github.com/manavdabhi).
+This repository is [Manav Dabhi's](https://github.com/manavdabhi) fork of [zainshaikh4105-sketch/SuratGo](https://github.com/zainshaikh4105-sketch/SuratGo). Credit belongs to the original authors and [project contributors](https://github.com/manavdabhi/SuratGo/graphs/contributors).
