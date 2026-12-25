@@ -1,0 +1,19 @@
+SuratGo
+Copyright 2026 SuratGo contributors
+
+Licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+Project contributor acknowledgments:
+- Manav Dabhi (https://github.com/manavdabhi): Research and development (R&D), and product design.
+- zainshaikh4105-sketch (https://github.com/zainshaikh4105-sketch): UI creation and API development.
+
+Upstream repository: https://github.com/zainshaikh4105-sketch/SuratGo
+Existing upstream author and attribution notices are retained.
+
+Third-party libraries, datasets, sample media, externally sourced models and
+map/transit data retain their respective licenses and terms. This notice
+does not relicense third-party material.
+
+These attribution notices are informational and do not modify the Apache
+License, Version 2.0.

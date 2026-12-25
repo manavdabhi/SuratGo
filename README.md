@@ -5,6 +5,7 @@
 # Your city. Your route. SuratGo.
 ### Explore Surat's City Bus and BRTS network in English, ગુજરાતી and हिन्दी.
 
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![.NET](https://img.shields.io/badge/.NET-8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-MVC%20%2B%20Web%20API-512BD4?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -232,10 +233,21 @@ SuratGo/
 | No departure time or fare | Check whether timetable and distance data exist for that route. |
 | Browser shows a local HTTPS warning | Trust the .NET development certificate, then restart both apps. |
 
-## Contributing and reuse
+## Development and maintenance
 
 For naming conventions, schema changes, imports, map editing and translation maintenance, read **[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)**. Report reproducible problems through [Issues](https://github.com/manavdabhi/SuratGo/issues), including the page, steps and relevant error with credentials removed.
 
-There is currently **no repository-level license file**. Check permission before reuse or redistribution, and preserve the terms and attribution of included third-party data and libraries.
+
 
 This repository is [Manav Dabhi's](https://github.com/manavdabhi) fork of [zainshaikh4105-sketch/SuratGo](https://github.com/zainshaikh4105-sketch/SuratGo). Credit belongs to the original authors and [project contributors](https://github.com/manavdabhi/SuratGo/graphs/contributors).
+
+## Contributors
+
+| Contributor | Contribution |
+| --- | --- |
+| [Manav Dabhi](https://github.com/manavdabhi) | Research and development (R&D), and product design |
+| [zainshaikh4105-sketch](https://github.com/zainshaikh4105-sketch) | UI creation and API development |
+
+## License
+
+Except where otherwise noted, original project material is licensed under the **[Apache License 2.0](LICENSE)**. See [NOTICE](NOTICE) for contributor attribution. Third-party libraries, datasets, sample media, externally sourced models and map/transit data retain their respective licenses and terms; Apache 2.0 does not relicense those materials.
